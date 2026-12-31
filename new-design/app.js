@@ -1,0 +1,28 @@
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const categories={bamboo:'Бамбуковые панели',louver:'PS луверы',rock:'Скала'};
+let products=[],projects=[],category='all',limit=12,projectLimit=3;
+const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const image=id=>window.FAKTURA_IMAGES[id]||'';
+const price=p=>Number.isFinite(p.price)&&p.price>0?new Intl.NumberFormat('ru-RU').format(p.price)+' ₽ / шт.':'Цена по запросу';
+function syncImages(){for(const el of $$('[data-image]'))el.src=image(el.dataset.image)}
+function norm(s){return String(s||'').toLowerCase().replace(/ё/g,'е').replace(/[авекмнорстух]/g,c=>({'а':'a','в':'b','е':'e','к':'k','м':'m','н':'h','о':'o','р':'p','с':'c','т':'t','у':'y','х':'x'}[c])).replace(/\s+/g,'')}
+function select(cat){category=cat;limit=12;$$('[data-filter]').forEach(x=>{x.classList.toggle('active',x.dataset.filter===category);x.setAttribute('aria-pressed',String(x.dataset.filter===category))});render()}
+function render(){
+ let q=$('#search').value.trim(),matches=products.filter(p=>(category==='all'||p.category===category)&&(!q||norm([p.code,p.name,p.texture,p.finish,p.size,categories[p.category]].join(' ')).includes(norm(q))));
+ $('#count').textContent=matches.length+' позиций';$('#product-grid').innerHTML=matches.length?matches.slice(0,limit).map(p=>'<button class="product" type="button" data-product="'+esc(p.id)+'"><div class="product-image"><img src="'+image(p.id)+'" alt="'+esc(p.name)+'" loading="lazy"><span class="open-arrow" aria-hidden="true">↗</span></div><h3>'+esc(p.name)+'</h3><span class="spec">'+esc(p.size)+'</span><span class="price">'+esc(price(p))+'</span></button>').join(''):'<p class="empty">Ничего не найдено. Попробуйте другой артикул или категорию.</p>';
+ $('#more').hidden=matches.length<=limit;
+}
+function renderProjects(){$('#projects-grid').innerHTML=projects.slice(0,projectLimit).map(p=>'<article class="project"><img src="'+image(p.id)+'" alt="'+esc(p.title)+'" loading="lazy"><h3>'+esc(p.title)+'</h3><p>'+esc(p.meta)+'</p></article>').join('');$('#more-projects').hidden=projectLimit>=projects.length}
+function detail(id){const p=products.find(x=>x.id===id);if(!p)return;$('#modal-image').src=image(p.id);$('#modal-image').alt=p.name;$('#modal-title').textContent=p.name;$('#modal-category').textContent=categories[p.category];$('#modal-price').textContent=price(p);$('#modal-spec').innerHTML=[['Артикул',p.code],['Размер',p.size],['Текстура',p.texture],['Фактура',p.finish]].filter(x=>x[1]).map(([a,b])=>'<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>').join('');$('#product-modal').showModal()}
+syncImages();
+$('.menu-toggle').onclick=()=>{let isOpen=$('#navigation').classList.toggle('open');$('.menu-toggle').setAttribute('aria-expanded',String(isOpen))};
+$$('nav a').forEach(x=>x.addEventListener('click',()=>{$('#navigation').classList.remove('open');$('.menu-toggle').setAttribute('aria-expanded','false')}));
+$$('[data-filter]').forEach(x=>x.onclick=()=>select(x.dataset.filter));
+$$('[data-category]').forEach(x=>x.onclick=()=>{$('#search').value='';select(x.dataset.category)});
+$('#search').addEventListener('input',()=>{limit=12;render()});
+$('#more').onclick=()=>{limit+=12;render()};
+$('#more-projects').onclick=()=>{projectLimit=projects.length;renderProjects()};
+$('#product-grid').addEventListener('click',e=>{let b=e.target.closest('[data-product]');if(b)detail(b.dataset.product)});
+$('.close').onclick=()=>$('#product-modal').close();$('#product-modal').addEventListener('click',e=>{if(e.target===$('#product-modal'))$('#product-modal').close()});
+Promise.all([fetch('products.json').then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),fetch('projects.json').then(r=>{if(!r.ok)throw Error('projects');return r.json()})]).then(([a,b])=>{products=a;projects=b;render();renderProjects()}).catch(()=>{$('#product-grid').innerHTML='<p class="empty">Не удалось загрузить каталог. <a href="/">Открыть действующую версию сайта.</a></p>'});
