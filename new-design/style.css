@@ -29,3 +29,13 @@
 .paired-modal .modal-layout dd{overflow-wrap:anywhere}
 @media(min-width:761px) and (max-width:1000px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 10px}.product.paired{grid-column:1/-1}.product.paired .paired-image img{aspect-ratio:0.91}.product.paired h3{font-size:19px}.product.paired .spec{font-size:13px}.paired-prices strong{font-size:14px}.paired-modal .modal-layout{grid-template-columns:1fr}.paired-modal .modal-layout>img{height:auto;max-height:none;aspect-ratio:.96;object-fit:contain;padding:7px}.paired-modal .modal-layout>div{padding:20px}.paired-modal .modal-layout h2{font-size:34px}}
+
+/* The same dimensional card treatment for PS louvers and decorative rock. */
+.product.technical{background:var(--paper);border:1px solid var(--line);padding:0 0 14px}
+.product.technical .technical-image{background:white}
+.product.technical .technical-image img{aspect-ratio:.91;object-fit:contain;object-position:center;background:white}
+.product.technical .open-arrow{right:7px;top:7px;bottom:auto;background:rgba(248,246,241,.92)}
+.product.technical h3{font-size:clamp(15px,1.5vw,19px);font-weight:600;line-height:1.3;margin:15px 14px 5px}
+.product.technical .spec{font-size:12px;line-height:1.5;margin:0 14px 11px;overflow-wrap:anywhere}
+.product.technical .price{width:calc(100% - 28px);margin: auto 14px 0;padding-top:10px;border-top:1px solid var(--line);font-size:13px;font-weight:600}
+@media(max-width:760px){.product.technical{grid-column:1/-1}.product.technical h3{font-size:19px}.product.technical .spec{font-size:13px}.product.technical .price{font-size:14px}}
