@@ -2170,7 +2170,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 1
+    "source_page": 1,
+    "technical_image": "technical-louver-001"
   },
   {
     "id": "louver-002",
@@ -2181,7 +2182,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 2
+    "source_page": 2,
+    "technical_image": "technical-louver-002"
   },
   {
     "id": "louver-003",
@@ -2192,7 +2194,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 3
+    "source_page": 3,
+    "technical_image": "technical-louver-003"
   },
   {
     "id": "louver-004",
@@ -2203,7 +2206,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 4
+    "source_page": 4,
+    "technical_image": "technical-louver-004"
   },
   {
     "id": "louver-005",
@@ -2214,7 +2218,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 5
+    "source_page": 5,
+    "technical_image": "technical-louver-005"
   },
   {
     "id": "louver-006",
@@ -2225,7 +2230,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 6
+    "source_page": 6,
+    "technical_image": "technical-louver-006"
   },
   {
     "id": "louver-007",
@@ -2236,7 +2242,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 7
+    "source_page": 7,
+    "technical_image": "technical-louver-007"
   },
   {
     "id": "louver-008",
@@ -2248,7 +2255,8 @@
     "finish": "",
     "price": null,
     "source_page": 8,
-    "verify_code": true
+    "verify_code": true,
+    "technical_image": "technical-louver-008"
   },
   {
     "id": "louver-009",
@@ -2259,7 +2267,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 9
+    "source_page": 9,
+    "technical_image": "technical-louver-009"
   },
   {
     "id": "louver-010",
@@ -2270,7 +2279,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 10
+    "source_page": 10,
+    "technical_image": "technical-louver-010"
   },
   {
     "id": "louver-011",
@@ -2281,7 +2291,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 11
+    "source_page": 11,
+    "technical_image": "technical-louver-011"
   },
   {
     "id": "louver-012",
@@ -2292,7 +2303,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 12
+    "source_page": 12,
+    "technical_image": "technical-louver-012"
   },
   {
     "id": "louver-013",
@@ -2303,7 +2315,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 13
+    "source_page": 13,
+    "technical_image": "technical-louver-013"
   },
   {
     "id": "louver-014",
@@ -2314,7 +2327,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 14
+    "source_page": 14,
+    "technical_image": "technical-louver-014"
   },
   {
     "id": "louver-015",
@@ -2325,7 +2339,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 15
+    "source_page": 15,
+    "technical_image": "technical-louver-015"
   },
   {
     "id": "louver-016",
@@ -2337,7 +2352,8 @@
     "finish": "",
     "price": null,
     "source_page": 16,
-    "verify_code": true
+    "verify_code": true,
+    "technical_image": "technical-louver-016"
   },
   {
     "id": "louver-017",
@@ -2348,7 +2364,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 17
+    "source_page": 17,
+    "technical_image": "technical-louver-017"
   },
   {
     "id": "louver-018",
@@ -2359,7 +2376,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 18
+    "source_page": 18,
+    "technical_image": "technical-louver-018"
   },
   {
     "id": "louver-019",
@@ -2370,7 +2388,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 19
+    "source_page": 19,
+    "technical_image": "technical-louver-019"
   },
   {
     "id": "louver-020",
@@ -2382,7 +2401,8 @@
     "finish": "",
     "price": null,
     "source_page": 20,
-    "verify_code": true
+    "verify_code": true,
+    "technical_image": "technical-louver-020"
   },
   {
     "id": "louver-021",
@@ -2393,7 +2413,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 21
+    "source_page": 21,
+    "technical_image": "technical-louver-021"
   },
   {
     "id": "louver-022",
@@ -2404,7 +2425,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 22
+    "source_page": 22,
+    "technical_image": "technical-louver-022"
   },
   {
     "id": "louver-023",
@@ -2415,7 +2437,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 23
+    "source_page": 23,
+    "technical_image": "technical-louver-023"
   },
   {
     "id": "louver-024",
@@ -2426,7 +2449,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 24
+    "source_page": 24,
+    "technical_image": "technical-louver-024"
   },
   {
     "id": "louver-025",
@@ -2437,7 +2461,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 25
+    "source_page": 25,
+    "technical_image": "technical-louver-025"
   },
   {
     "id": "louver-026",
@@ -2448,7 +2473,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 26
+    "source_page": 26,
+    "technical_image": "technical-louver-026"
   },
   {
     "id": "louver-027",
@@ -2459,7 +2485,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 27
+    "source_page": 27,
+    "technical_image": "technical-louver-027"
   },
   {
     "id": "louver-028",
@@ -2470,7 +2497,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 28
+    "source_page": 28,
+    "technical_image": "technical-louver-028"
   },
   {
     "id": "louver-029",
@@ -2481,7 +2509,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 29
+    "source_page": 29,
+    "technical_image": "technical-louver-029"
   },
   {
     "id": "louver-030",
@@ -2493,7 +2522,8 @@
     "finish": "",
     "price": null,
     "source_page": 30,
-    "verify_code": true
+    "verify_code": true,
+    "technical_image": "technical-louver-030"
   },
   {
     "id": "louver-031",
@@ -2505,7 +2535,8 @@
     "finish": "",
     "price": null,
     "source_page": 31,
-    "verify_code": true
+    "verify_code": true,
+    "technical_image": "technical-louver-031"
   },
   {
     "id": "louver-032",
@@ -2516,7 +2547,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 32
+    "source_page": 32,
+    "technical_image": "technical-louver-032"
   },
   {
     "id": "louver-033",
@@ -2527,7 +2559,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 33
+    "source_page": 33,
+    "technical_image": "technical-louver-033"
   },
   {
     "id": "louver-034",
@@ -2538,7 +2571,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 34
+    "source_page": 34,
+    "technical_image": "technical-louver-034"
   },
   {
     "id": "louver-035",
@@ -2549,7 +2583,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 35
+    "source_page": 35,
+    "technical_image": "technical-louver-035"
   },
   {
     "id": "louver-036",
@@ -2560,7 +2595,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 36
+    "source_page": 36,
+    "technical_image": "technical-louver-036"
   },
   {
     "id": "louver-037",
@@ -2571,7 +2607,8 @@
     "texture": "Рельеф",
     "finish": "",
     "price": null,
-    "source_page": 37
+    "source_page": 37,
+    "technical_image": "technical-louver-037"
   },
   {
     "id": "rock-001",
@@ -2583,7 +2620,8 @@
     "finish": "",
     "price": null,
     "source_page": 1,
-    "verify_code": true
+    "verify_code": true,
+    "technical_image": "technical-rock-001"
   },
   {
     "id": "rock-002",
@@ -2595,7 +2633,8 @@
     "finish": "",
     "price": null,
     "source_page": 2,
-    "verify_code": true
+    "verify_code": true,
+    "technical_image": "technical-rock-002"
   },
   {
     "id": "rock-003",
@@ -2606,7 +2645,8 @@
     "texture": "Объёмный рельеф",
     "finish": "",
     "price": null,
-    "source_page": 3
+    "source_page": 3,
+    "technical_image": "technical-rock-003"
   },
   {
     "id": "rock-004",
@@ -2617,7 +2657,8 @@
     "texture": "Объёмный рельеф",
     "finish": "",
     "price": null,
-    "source_page": 4
+    "source_page": 4,
+    "technical_image": "technical-rock-004"
   },
   {
     "id": "rock-005",
@@ -2629,7 +2670,9 @@
     "finish": "",
     "price": null,
     "source_page": 5,
-    "verify_size": true
+    "verify_size": true,
+    "dimension_note": "Размер уточняется: схема и текстовые размеры в каталоге не совпадают.",
+    "technical_image": "technical-rock-005"
   },
   {
     "id": "rock-006",
@@ -2640,7 +2683,8 @@
     "texture": "Объёмный рельеф",
     "finish": "",
     "price": null,
-    "source_page": 6
+    "source_page": 6,
+    "technical_image": "technical-rock-006"
   },
   {
     "id": "rock-007",
@@ -2651,7 +2695,8 @@
     "texture": "Объёмный рельеф",
     "finish": "",
     "price": null,
-    "source_page": 7
+    "source_page": 7,
+    "technical_image": "technical-rock-007"
   },
   {
     "id": "rock-008",
@@ -2662,7 +2707,8 @@
     "texture": "Объёмный рельеф",
     "finish": "",
     "price": null,
-    "source_page": 8
+    "source_page": 8,
+    "technical_image": "technical-rock-008"
   },
   {
     "id": "rock-009",
@@ -2673,6 +2719,7 @@
     "texture": "Объёмный рельеф",
     "finish": "",
     "price": null,
-    "source_page": 9
+    "source_page": 9,
+    "technical_image": "technical-rock-009"
   }
 ]
