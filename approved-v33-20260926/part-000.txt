@@ -1403,33 +1403,33 @@ body{background:var(--caramel-base)}
 
 /* V47 — mobile SPA catalog: compact 2-column layout */
 @media(max-width:720px){
-  body.mobile-home-active:has(#catalogGrid) #fakturaMobileHome{display:none!important}
-  body.mobile-home-active:has(#catalogGrid) .section{padding:22px 0 42px!important}
-  body.mobile-home-active:has(#catalogGrid) .section>.eyebrow,
-  body.mobile-home-active:has(#catalogGrid) .section>.page-title,
-  body.mobile-home-active:has(#catalogGrid) .section>.intro{display:none!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-tools{margin:0 0 14px!important;padding:0!important;gap:8px!important}
-  body.mobile-home-active:has(#catalogGrid) .panel-folders-copy{margin:0 0 12px!important}
-  body.mobile-home-active:has(#catalogGrid) .panel-folders-copy>p{display:none!important}
-  body.mobile-home-active:has(#catalogGrid) .panel-folders-copy .eyebrow{font-size:9px!important;margin:0 0 5px!important}
-  body.mobile-home-active:has(#catalogGrid) .panel-folders-copy .section-title{font-size:26px!important;margin:0!important}
-  body.mobile-home-active:has(#catalogGrid) .panel-folders{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
-  body.mobile-home-active:has(#catalogGrid) .panel-folder{min-height:118px!important;padding:13px!important}
-  body.mobile-home-active:has(#catalogGrid) .panel-folder h3{font-size:17px!important;line-height:1.05!important}
-  body.mobile-home-active:has(#catalogGrid) .panel-folder-meta{margin-top:18px!important;display:block!important;font-size:8px!important;letter-spacing:.07em!important}
-  body.mobile-home-active:has(#catalogGrid) .panel-folder-meta span:last-child{display:none!important}
-  body.mobile-home-active:has(#catalogGrid) .panel-folder-note{display:none!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-grid-title{margin:24px 0 11px!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-grid-title h2{font-size:26px!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-grid-title p{display:none!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-grid .product{min-width:0!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-grid .product>img{width:100%!important;height:auto!important;aspect-ratio:.88/1!important;object-fit:cover!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-grid .product-body{padding:10px!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-grid .product-body small{font-size:7px!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-grid .product-body h3{font-size:16px!important;line-height:1.05!important;margin:4px 0!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-grid .product-body p{font-size:9px!important;line-height:1.3!important;margin:4px 0!important}
-  body.mobile-home-active:has(#catalogGrid) .catalog-grid .price{font-size:11px!important}
+  body.faktura-catalog-active #fakturaMobileHome{display:none!important}
+  body.faktura-catalog-active .section{padding:22px 0 42px!important}
+  body.faktura-catalog-active .section>.eyebrow,
+  body.faktura-catalog-active .section>.page-title,
+  body.faktura-catalog-active .section>.intro{display:none!important}
+  body.faktura-catalog-active .catalog-tools{margin:0 0 14px!important;padding:0!important;gap:8px!important}
+  body.faktura-catalog-active .panel-folders-copy{margin:0 0 12px!important}
+  body.faktura-catalog-active .panel-folders-copy>p{display:none!important}
+  body.faktura-catalog-active .panel-folders-copy .eyebrow{font-size:9px!important;margin:0 0 5px!important}
+  body.faktura-catalog-active .panel-folders-copy .section-title{font-size:26px!important;margin:0!important}
+  body.faktura-catalog-active .panel-folders{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+  body.faktura-catalog-active .panel-folder{min-height:118px!important;padding:13px!important}
+  body.faktura-catalog-active .panel-folder h3{font-size:17px!important;line-height:1.05!important}
+  body.faktura-catalog-active .panel-folder-meta{margin-top:18px!important;display:block!important;font-size:8px!important;letter-spacing:.07em!important}
+  body.faktura-catalog-active .panel-folder-meta span:last-child{display:none!important}
+  body.faktura-catalog-active .panel-folder-note{display:none!important}
+  body.faktura-catalog-active .catalog-grid-title{margin:24px 0 11px!important}
+  body.faktura-catalog-active .catalog-grid-title h2{font-size:26px!important}
+  body.faktura-catalog-active .catalog-grid-title p{display:none!important}
+  body.faktura-catalog-active .catalog-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+  body.faktura-catalog-active .catalog-grid .product{min-width:0!important}
+  body.faktura-catalog-active .catalog-grid .product-img img{display:block!important;width:100%!important;height:auto!important;aspect-ratio:.88/1!important;object-fit:cover!important}
+  body.faktura-catalog-active .catalog-grid .product-body{padding:10px!important;min-height:0!important;overflow-wrap:anywhere}
+  body.faktura-catalog-active .catalog-grid .product-body small{font-size:10px!important}
+  body.faktura-catalog-active .catalog-grid .product-body h3{font-size:16px!important;line-height:1.05!important;margin:4px 0!important}
+  body.faktura-catalog-active .catalog-grid .product-body p{font-size:11px!important;line-height:1.3!important;margin:4px 0!important}
+  body.faktura-catalog-active .catalog-grid .price{font-size:13px!important}
 }
 
 /* V52 — unified vector messenger row; no PNG padding/cropping */
@@ -1442,6 +1442,9 @@ body{background:var(--caramel-base)}
  .fmm-icon-2gis{background-image:url("assets/gis.svg?v=52")!important}
 }
 
+
+/* Keep the mobile landing visible only on the home route. */
+@media(max-width:900px){body:not(.mobile-home-active) #fakturaMobileHome{display:none!important}}
 </style></head><body class="mobile-home-active">
 <div id="fakturaMobileHome" aria-label="Мобильная главная ФАКТУРА">
   <section class="fm-hero">
