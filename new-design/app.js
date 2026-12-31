@@ -25,7 +25,8 @@ function productCard(p){
   const specs=[pair.panel.weight?'5 мм · '+pair.panel.weight:'5 мм',pair.panel.texture].filter(Boolean).join(' · ');
   return '<button class="product paired" type="button" data-product="'+esc(p.id)+'"><div class="product-image paired-image"><img src="'+image(pair.image)+'" alt="'+esc(pair.title)+' — панель 290 × 115 см и лувер 290 × 15 см" loading="lazy"><span class="open-arrow" aria-hidden="true">↗</span></div><h3>'+esc(pair.title)+'</h3><span class="spec">'+esc(specs)+'</span>'+pairPrices(pair)+'</button>';
  }
- return '<button class="product" type="button" data-product="'+esc(p.id)+'"><div class="product-image"><img src="'+image(p.id)+'" alt="'+esc(p.name)+'" loading="lazy"><span class="open-arrow" aria-hidden="true">↗</span></div><h3>'+esc(p.name)+'</h3><span class="spec">'+esc(p.size)+'</span><span class="price">'+esc(price(p))+'</span></button>';
+ const tech=!!p.technical_image;
+ return '<button class="product'+(tech?' technical':'')+'" type="button" data-product="'+esc(p.id)+'"><div class="product-image'+(tech?' technical-image':'')+'"><img src="'+image(p.technical_image||p.id)+'" alt="'+esc(p.name)+(p.dimension_note?' — фактура':tech?' — вид изделия и схема размеров':'')+'" loading="lazy"><span class="open-arrow" aria-hidden="true">↗</span></div><h3>'+esc(p.name)+'</h3><span class="spec">'+esc(p.size)+'</span><span class="price">'+esc(price(p))+'</span></button>';
 }
 function render(){
  let q=$('#search').value.trim(),matches=products.filter(p=>matchesCategory(p)&&(!q||norm([p.code,p.name,p.texture,p.finish,p.size,categories[p.category]].join(' ')).includes(norm(q))));
@@ -39,15 +40,15 @@ function renderProjects(){$('#projects-grid').innerHTML=projects.slice(0,project
 function detail(id){
  const p=products.find(x=>x.id===id);if(!p)return;
  const pair=pairOf(p),dialog=$('#product-modal');
- dialog.classList.toggle('paired-modal',!!pair);
- $('#modal-image').src=image(pair?pair.image:p.id);
+ dialog.classList.toggle('paired-modal',!!pair||!!p.technical_image);
+ $('#modal-image').src=image(pair?pair.image:(p.technical_image||p.id));
  $('#modal-image').alt=pair?pair.title+' — панель и лувер с размерами':p.name;
  $('#modal-title').textContent=pair?pair.title:p.name;
  $('#modal-category').textContent=pair?'Бамбуковые панели и луверы':categories[p.category];
  $('#modal-price').innerHTML=pair?pairPrices(pair):esc(price(p));
  const spec=pair?[
  ['Артикул',pair.panel.code],['Размер панели',pair.panel.size],['Размер лувера',pair.louver.size],['Вес панели',pair.panel.weight],['Текстура панели',pair.panel.texture],['Фактура',pair.panel.finish]
- ]:[['Артикул',p.code],['Размер',p.size],['Текстура',p.texture],['Фактура',p.finish]];
+ ]:[['Артикул',p.code],['Размер',p.size],['Текстура',p.texture],['Фактура',p.finish],['Примечание',p.dimension_note]];
  $('#modal-spec').innerHTML=spec.filter(x=>x[1]).map(([a,b])=>'<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>').join('');
  $('#modal-related').hidden=true;if(!dialog.open)dialog.showModal();
 }
@@ -63,4 +64,4 @@ $('#more').onclick=()=>{limit+=12;render()};
 $('#more-projects').onclick=()=>{projectLimit=projects.length;renderProjects()};
 $('#product-grid').addEventListener('click',e=>{let b=e.target.closest('[data-product]');if(b)detail(b.dataset.product)});
 $('.close').onclick=()=>$('#product-modal').close();$('#product-modal').addEventListener('click',e=>{if(e.target===$('#product-modal'))$('#product-modal').close()});
-Promise.all([fetch('products.json?v=3').then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),fetch('projects.json').then(r=>{if(!r.ok)throw Error('projects');return r.json()})]).then(([a,b])=>{products=a;projects=b;render();renderProjects()}).catch(()=>{$('#product-grid').innerHTML='<p class="empty">Не удалось загрузить каталог. <a href="/">Открыть действующую версию сайта.</a></p>'});
+Promise.all([fetch('products.json?v=4').then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),fetch('projects.json').then(r=>{if(!r.ok)throw Error('projects');return r.json()})]).then(([a,b])=>{products=a;projects=b;render();renderProjects()}).catch(()=>{$('#product-grid').innerHTML='<p class="empty">Не удалось загрузить каталог. <a href="/">Открыть действующую версию сайта.</a></p>'});
