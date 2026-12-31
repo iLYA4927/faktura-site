@@ -8,7 +8,19 @@
     "texture": "шероховатая",
     "finish": "кристалическое/алмазное зерно",
     "price": null,
-    "source_page": 1
+    "source_page": 1,
+    "related_id": "bamboo-louver-001"
+  },
+  {
+    "id": "bamboo-louver-001",
+    "category": "bamboo-louver",
+    "code": "5001",
+    "name": "Бамбуковый лувер 5001 (с блестками)",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 1,
+    "related_id": "bamboo-001"
   },
   {
     "id": "bamboo-002",
@@ -19,7 +31,19 @@
     "texture": "шероховатая",
     "finish": "кристалическое/алмазное зерно",
     "price": null,
-    "source_page": 2
+    "source_page": 2,
+    "related_id": "bamboo-louver-002"
+  },
+  {
+    "id": "bamboo-louver-002",
+    "category": "bamboo-louver",
+    "code": "5003",
+    "name": "Бамбуковый лувер 5003 (с блестками)",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 2,
+    "related_id": "bamboo-002"
   },
   {
     "id": "bamboo-003",
@@ -30,7 +54,19 @@
     "texture": "шероховатая",
     "finish": "кристалическое/алмазное зерно",
     "price": null,
-    "source_page": 3
+    "source_page": 3,
+    "related_id": "bamboo-louver-003"
+  },
+  {
+    "id": "bamboo-louver-003",
+    "category": "bamboo-louver",
+    "code": "5005",
+    "name": "Бамбуковый лувер 5005 (с блестками)",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 3,
+    "related_id": "bamboo-003"
   },
   {
     "id": "bamboo-004",
@@ -41,7 +77,19 @@
     "texture": "волокна дерева",
     "finish": "",
     "price": null,
-    "source_page": 4
+    "source_page": 4,
+    "related_id": "bamboo-louver-004"
+  },
+  {
+    "id": "bamboo-louver-004",
+    "category": "bamboo-louver",
+    "code": "5129",
+    "name": "Бамбуковый лувер 5129",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 4,
+    "related_id": "bamboo-004"
   },
   {
     "id": "bamboo-005",
@@ -52,7 +100,19 @@
     "texture": "волокна дерева",
     "finish": "",
     "price": null,
-    "source_page": 5
+    "source_page": 5,
+    "related_id": "bamboo-louver-005"
+  },
+  {
+    "id": "bamboo-louver-005",
+    "category": "bamboo-louver",
+    "code": "5137",
+    "name": "Бамбуковый лувер 5137",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 5,
+    "related_id": "bamboo-005"
   },
   {
     "id": "bamboo-006",
@@ -63,7 +123,19 @@
     "texture": "волокна дерева",
     "finish": "",
     "price": null,
-    "source_page": 6
+    "source_page": 6,
+    "related_id": "bamboo-louver-006"
+  },
+  {
+    "id": "bamboo-louver-006",
+    "category": "bamboo-louver",
+    "code": "5139",
+    "name": "Бамбуковый лувер 5139",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 6,
+    "related_id": "bamboo-006"
   },
   {
     "id": "bamboo-007",
@@ -74,7 +146,19 @@
     "texture": "шершавая, под мрамор",
     "finish": "",
     "price": null,
-    "source_page": 7
+    "source_page": 7,
+    "related_id": "bamboo-louver-007"
+  },
+  {
+    "id": "bamboo-louver-007",
+    "category": "bamboo-louver",
+    "code": "5160",
+    "name": "Бамбуковый лувер 5160",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 7,
+    "related_id": "bamboo-007"
   },
   {
     "id": "bamboo-008",
@@ -85,7 +169,19 @@
     "texture": "шершавая",
     "finish": "",
     "price": null,
-    "source_page": 8
+    "source_page": 8,
+    "related_id": "bamboo-louver-008"
+  },
+  {
+    "id": "bamboo-louver-008",
+    "category": "bamboo-louver",
+    "code": "5175",
+    "name": "Бамбуковый лувер 5175",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 8,
+    "related_id": "bamboo-008"
   },
   {
     "id": "bamboo-009",
@@ -96,7 +192,19 @@
     "texture": "шероховатая",
     "finish": "",
     "price": null,
-    "source_page": 9
+    "source_page": 9,
+    "related_id": "bamboo-louver-009"
+  },
+  {
+    "id": "bamboo-louver-009",
+    "category": "bamboo-louver",
+    "code": "8033 металл",
+    "name": "Бамбуковый лувер 8033 металл",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 9,
+    "related_id": "bamboo-009"
   },
   {
     "id": "bamboo-010",
@@ -107,7 +215,19 @@
     "texture": "шероховатая",
     "finish": "",
     "price": null,
-    "source_page": 10
+    "source_page": 10,
+    "related_id": "bamboo-louver-010"
+  },
+  {
+    "id": "bamboo-louver-010",
+    "category": "bamboo-louver",
+    "code": "8036 металл серый",
+    "name": "Бамбуковый лувер 8036 металл серый",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 10,
+    "related_id": "bamboo-010"
   },
   {
     "id": "bamboo-011",
@@ -118,7 +238,19 @@
     "texture": "шероховатая",
     "finish": "",
     "price": null,
-    "source_page": 11
+    "source_page": 11,
+    "related_id": "bamboo-louver-011"
+  },
+  {
+    "id": "bamboo-louver-011",
+    "category": "bamboo-louver",
+    "code": "8039 металл",
+    "name": "Бамбуковый лувер 8039 металл",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 11,
+    "related_id": "bamboo-011"
   },
   {
     "id": "bamboo-012",
@@ -129,7 +261,19 @@
     "texture": "гладкая",
     "finish": "",
     "price": null,
-    "source_page": 12
+    "source_page": 12,
+    "related_id": "bamboo-louver-012"
+  },
+  {
+    "id": "bamboo-louver-012",
+    "category": "bamboo-louver",
+    "code": "8045",
+    "name": "Бамбуковый лувер 8045",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 12,
+    "related_id": "bamboo-012"
   },
   {
     "id": "bamboo-013",
@@ -140,7 +284,19 @@
     "texture": "гладкая",
     "finish": "",
     "price": null,
-    "source_page": 13
+    "source_page": 13,
+    "related_id": "bamboo-louver-013"
+  },
+  {
+    "id": "bamboo-louver-013",
+    "category": "bamboo-louver",
+    "code": "8046",
+    "name": "Бамбуковый лувер 8046",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 13,
+    "related_id": "bamboo-013"
   },
   {
     "id": "bamboo-014",
@@ -151,7 +307,19 @@
     "texture": "гладкая",
     "finish": "",
     "price": null,
-    "source_page": 14
+    "source_page": 14,
+    "related_id": "bamboo-louver-014"
+  },
+  {
+    "id": "bamboo-louver-014",
+    "category": "bamboo-louver",
+    "code": "8048",
+    "name": "Бамбуковый лувер 8048",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 14,
+    "related_id": "bamboo-014"
   },
   {
     "id": "bamboo-015",
@@ -162,7 +330,19 @@
     "texture": "гладкая",
     "finish": "",
     "price": null,
-    "source_page": 15
+    "source_page": 15,
+    "related_id": "bamboo-louver-015"
+  },
+  {
+    "id": "bamboo-louver-015",
+    "category": "bamboo-louver",
+    "code": "8049",
+    "name": "Бамбуковый лувер 8049",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 15,
+    "related_id": "bamboo-015"
   },
   {
     "id": "bamboo-016",
@@ -174,7 +354,20 @@
     "finish": "",
     "price": null,
     "source_page": 16,
-    "verify_code": true
+    "verify_code": true,
+    "related_id": "bamboo-louver-016"
+  },
+  {
+    "id": "bamboo-louver-016",
+    "category": "bamboo-louver",
+    "code": "8051",
+    "name": "Бамбуковый лувер 8051",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 16,
+    "verify_code": true,
+    "related_id": "bamboo-016"
   },
   {
     "id": "bamboo-017",
@@ -185,7 +378,19 @@
     "texture": "гладкая",
     "finish": "",
     "price": null,
-    "source_page": 17
+    "source_page": 17,
+    "related_id": "bamboo-louver-017"
+  },
+  {
+    "id": "bamboo-louver-017",
+    "category": "bamboo-louver",
+    "code": "8053",
+    "name": "Бамбуковый лувер 8053",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 17,
+    "related_id": "bamboo-017"
   },
   {
     "id": "bamboo-018",
@@ -196,7 +401,19 @@
     "texture": "гладкая",
     "finish": "",
     "price": null,
-    "source_page": 18
+    "source_page": 18,
+    "related_id": "bamboo-louver-018"
+  },
+  {
+    "id": "bamboo-louver-018",
+    "category": "bamboo-louver",
+    "code": "8055",
+    "name": "Бамбуковый лувер 8055",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 18,
+    "related_id": "bamboo-018"
   },
   {
     "id": "bamboo-019",
@@ -207,7 +424,19 @@
     "texture": "гладкая",
     "finish": "",
     "price": null,
-    "source_page": 19
+    "source_page": 19,
+    "related_id": "bamboo-louver-019"
+  },
+  {
+    "id": "bamboo-louver-019",
+    "category": "bamboo-louver",
+    "code": "8059",
+    "name": "Бамбуковый лувер 8059",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 19,
+    "related_id": "bamboo-019"
   },
   {
     "id": "bamboo-020",
@@ -218,7 +447,19 @@
     "texture": "гладкая",
     "finish": "",
     "price": null,
-    "source_page": 20
+    "source_page": 20,
+    "related_id": "bamboo-louver-020"
+  },
+  {
+    "id": "bamboo-louver-020",
+    "category": "bamboo-louver",
+    "code": "8060",
+    "name": "Бамбуковый лувер 8060",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 20,
+    "related_id": "bamboo-020"
   },
   {
     "id": "bamboo-021",
@@ -229,7 +470,19 @@
     "texture": "гладкая",
     "finish": "",
     "price": null,
-    "source_page": 21
+    "source_page": 21,
+    "related_id": "bamboo-louver-021"
+  },
+  {
+    "id": "bamboo-louver-021",
+    "category": "bamboo-louver",
+    "code": "8066",
+    "name": "Бамбуковый лувер 8066",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 21,
+    "related_id": "bamboo-021"
   },
   {
     "id": "bamboo-022",
@@ -240,7 +493,19 @@
     "texture": "гладкая",
     "finish": "",
     "price": null,
-    "source_page": 22
+    "source_page": 22,
+    "related_id": "bamboo-louver-022"
+  },
+  {
+    "id": "bamboo-louver-022",
+    "category": "bamboo-louver",
+    "code": "8067",
+    "name": "Бамбуковый лувер 8067",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 22,
+    "related_id": "bamboo-022"
   },
   {
     "id": "bamboo-023",
@@ -251,7 +516,19 @@
     "texture": "гладкая",
     "finish": "",
     "price": null,
-    "source_page": 23
+    "source_page": 23,
+    "related_id": "bamboo-louver-023"
+  },
+  {
+    "id": "bamboo-louver-023",
+    "category": "bamboo-louver",
+    "code": "8068",
+    "name": "Бамбуковый лувер 8068",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 23,
+    "related_id": "bamboo-023"
   },
   {
     "id": "bamboo-024",
@@ -262,7 +539,19 @@
     "texture": "шершавая",
     "finish": "тканевая",
     "price": null,
-    "source_page": 24
+    "source_page": 24,
+    "related_id": "bamboo-louver-024"
+  },
+  {
+    "id": "bamboo-louver-024",
+    "category": "bamboo-louver",
+    "code": "8069",
+    "name": "Бамбуковый лувер 8069",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 24,
+    "related_id": "bamboo-024"
   },
   {
     "id": "bamboo-025",
@@ -273,7 +562,19 @@
     "texture": "шершавая",
     "finish": "тканевая",
     "price": null,
-    "source_page": 25
+    "source_page": 25,
+    "related_id": "bamboo-louver-025"
+  },
+  {
+    "id": "bamboo-louver-025",
+    "category": "bamboo-louver",
+    "code": "8070",
+    "name": "Бамбуковый лувер 8070",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 25,
+    "related_id": "bamboo-025"
   },
   {
     "id": "bamboo-026",
@@ -284,7 +585,19 @@
     "texture": "шершавая",
     "finish": "тканевая",
     "price": null,
-    "source_page": 26
+    "source_page": 26,
+    "related_id": "bamboo-louver-026"
+  },
+  {
+    "id": "bamboo-louver-026",
+    "category": "bamboo-louver",
+    "code": "8087",
+    "name": "Бамбуковый лувер 8087",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 26,
+    "related_id": "bamboo-026"
   },
   {
     "id": "bamboo-027",
@@ -295,7 +608,19 @@
     "texture": "шершавая",
     "finish": "тканевая",
     "price": null,
-    "source_page": 27
+    "source_page": 27,
+    "related_id": "bamboo-louver-027"
+  },
+  {
+    "id": "bamboo-louver-027",
+    "category": "bamboo-louver",
+    "code": "8088",
+    "name": "Бамбуковый лувер 8088",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 27,
+    "related_id": "bamboo-027"
   },
   {
     "id": "bamboo-028",
@@ -306,7 +631,19 @@
     "texture": "абстракция (под дерево)",
     "finish": "Шлифованная",
     "price": null,
-    "source_page": 28
+    "source_page": 28,
+    "related_id": "bamboo-louver-028"
+  },
+  {
+    "id": "bamboo-louver-028",
+    "category": "bamboo-louver",
+    "code": "813204-10",
+    "name": "Бамбуковый лувер 813204-10",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 28,
+    "related_id": "bamboo-028"
   },
   {
     "id": "bamboo-029",
@@ -317,7 +654,19 @@
     "texture": "абстракция (под дерево)",
     "finish": "Шлифованная",
     "price": null,
-    "source_page": 29
+    "source_page": 29,
+    "related_id": "bamboo-louver-029"
+  },
+  {
+    "id": "bamboo-louver-029",
+    "category": "bamboo-louver",
+    "code": "813504-10",
+    "name": "Бамбуковый лувер 813504-10",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 29,
+    "related_id": "bamboo-029"
   },
   {
     "id": "bamboo-030",
@@ -328,7 +677,19 @@
     "texture": "абстракция (под дерево)",
     "finish": "Шлифованная",
     "price": null,
-    "source_page": 30
+    "source_page": 30,
+    "related_id": "bamboo-louver-030"
+  },
+  {
+    "id": "bamboo-louver-030",
+    "category": "bamboo-louver",
+    "code": "813206-10",
+    "name": "Бамбуковый лувер 813206-10",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 30,
+    "related_id": "bamboo-030"
   },
   {
     "id": "bamboo-031",
@@ -339,7 +700,19 @@
     "texture": "абстракция (под дерево)",
     "finish": "Шлифованная",
     "price": null,
-    "source_page": 31
+    "source_page": 31,
+    "related_id": "bamboo-louver-031"
+  },
+  {
+    "id": "bamboo-louver-031",
+    "category": "bamboo-louver",
+    "code": "813507-10",
+    "name": "Бамбуковый лувер 813507-10",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 31,
+    "related_id": "bamboo-031"
   },
   {
     "id": "bamboo-032",
@@ -350,7 +723,19 @@
     "texture": "абстракция (под дерево)",
     "finish": "Шлифованная",
     "price": null,
-    "source_page": 32
+    "source_page": 32,
+    "related_id": "bamboo-louver-032"
+  },
+  {
+    "id": "bamboo-louver-032",
+    "category": "bamboo-louver",
+    "code": "813508-10",
+    "name": "Бамбуковый лувер 813508-10",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 32,
+    "related_id": "bamboo-032"
   },
   {
     "id": "bamboo-033",
@@ -361,7 +746,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 33
+    "source_page": 33,
+    "related_id": "bamboo-louver-033"
+  },
+  {
+    "id": "bamboo-louver-033",
+    "category": "bamboo-louver",
+    "code": "8160",
+    "name": "Бамбуковый лувер 8160",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 33,
+    "related_id": "bamboo-033"
   },
   {
     "id": "bamboo-034",
@@ -372,7 +769,19 @@
     "texture": "волокна дерева",
     "finish": "",
     "price": null,
-    "source_page": 34
+    "source_page": 34,
+    "related_id": "bamboo-louver-034"
+  },
+  {
+    "id": "bamboo-louver-034",
+    "category": "bamboo-louver",
+    "code": "8171",
+    "name": "Бамбуковый лувер 8171",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 34,
+    "related_id": "bamboo-034"
   },
   {
     "id": "bamboo-035",
@@ -383,7 +792,19 @@
     "texture": "волокна дерева",
     "finish": "",
     "price": null,
-    "source_page": 35
+    "source_page": 35,
+    "related_id": "bamboo-louver-035"
+  },
+  {
+    "id": "bamboo-louver-035",
+    "category": "bamboo-louver",
+    "code": "8189",
+    "name": "Бамбуковый лувер 8189",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 35,
+    "related_id": "bamboo-035"
   },
   {
     "id": "bamboo-036",
@@ -394,7 +815,19 @@
     "texture": "волокна дерева",
     "finish": "",
     "price": null,
-    "source_page": 36
+    "source_page": 36,
+    "related_id": "bamboo-louver-036"
+  },
+  {
+    "id": "bamboo-louver-036",
+    "category": "bamboo-louver",
+    "code": "8190",
+    "name": "Бамбуковый лувер 8190",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 36,
+    "related_id": "bamboo-036"
   },
   {
     "id": "bamboo-037",
@@ -405,7 +838,19 @@
     "texture": "волокна дерева",
     "finish": "",
     "price": null,
-    "source_page": 37
+    "source_page": 37,
+    "related_id": "bamboo-louver-037"
+  },
+  {
+    "id": "bamboo-louver-037",
+    "category": "bamboo-louver",
+    "code": "87031",
+    "name": "Бамбуковый лувер 87031",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 37,
+    "related_id": "bamboo-037"
   },
   {
     "id": "bamboo-038",
@@ -416,7 +861,19 @@
     "texture": "шершавая",
     "finish": "",
     "price": null,
-    "source_page": 38
+    "source_page": 38,
+    "related_id": "bamboo-louver-038"
+  },
+  {
+    "id": "bamboo-louver-038",
+    "category": "bamboo-louver",
+    "code": "DFH021",
+    "name": "Бамбуковый лувер DFH021",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 38,
+    "related_id": "bamboo-038"
   },
   {
     "id": "bamboo-039",
@@ -427,7 +884,19 @@
     "texture": "шершавая",
     "finish": "",
     "price": null,
-    "source_page": 39
+    "source_page": 39,
+    "related_id": "bamboo-louver-039"
+  },
+  {
+    "id": "bamboo-louver-039",
+    "category": "bamboo-louver",
+    "code": "DFH022",
+    "name": "Бамбуковый лувер DFH022",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 39,
+    "related_id": "bamboo-039"
   },
   {
     "id": "bamboo-040",
@@ -438,7 +907,19 @@
     "texture": "шершавая",
     "finish": "",
     "price": null,
-    "source_page": 40
+    "source_page": 40,
+    "related_id": "bamboo-louver-040"
+  },
+  {
+    "id": "bamboo-louver-040",
+    "category": "bamboo-louver",
+    "code": "DFH023",
+    "name": "Бамбуковый лувер DFH023",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 40,
+    "related_id": "bamboo-040"
   },
   {
     "id": "bamboo-041",
@@ -449,7 +930,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 41
+    "source_page": 41,
+    "related_id": "bamboo-louver-041"
+  },
+  {
+    "id": "bamboo-louver-041",
+    "category": "bamboo-louver",
+    "code": "P3",
+    "name": "Бамбуковый лувер P3",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 41,
+    "related_id": "bamboo-041"
   },
   {
     "id": "bamboo-042",
@@ -460,7 +953,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 42
+    "source_page": 42,
+    "related_id": "bamboo-louver-042"
+  },
+  {
+    "id": "bamboo-louver-042",
+    "category": "bamboo-louver",
+    "code": "P5",
+    "name": "Бамбуковый лувер P5",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 42,
+    "related_id": "bamboo-042"
   },
   {
     "id": "bamboo-043",
@@ -471,7 +976,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 43
+    "source_page": 43,
+    "related_id": "bamboo-louver-043"
+  },
+  {
+    "id": "bamboo-louver-043",
+    "category": "bamboo-louver",
+    "code": "P6",
+    "name": "Бамбуковый лувер P6",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 43,
+    "related_id": "bamboo-043"
   },
   {
     "id": "bamboo-044",
@@ -482,7 +999,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 44
+    "source_page": 44,
+    "related_id": "bamboo-louver-044"
+  },
+  {
+    "id": "bamboo-louver-044",
+    "category": "bamboo-louver",
+    "code": "P8",
+    "name": "Бамбуковый лувер P8",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 44,
+    "related_id": "bamboo-044"
   },
   {
     "id": "bamboo-045",
@@ -493,7 +1022,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 45
+    "source_page": 45,
+    "related_id": "bamboo-louver-045"
+  },
+  {
+    "id": "bamboo-louver-045",
+    "category": "bamboo-louver",
+    "code": "V3",
+    "name": "Бамбуковый лувер V3",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 45,
+    "related_id": "bamboo-045"
   },
   {
     "id": "bamboo-046",
@@ -504,7 +1045,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 46
+    "source_page": 46,
+    "related_id": "bamboo-louver-046"
+  },
+  {
+    "id": "bamboo-louver-046",
+    "category": "bamboo-louver",
+    "code": "V5",
+    "name": "Бамбуковый лувер V5",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 46,
+    "related_id": "bamboo-046"
   },
   {
     "id": "bamboo-047",
@@ -515,7 +1068,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 47
+    "source_page": 47,
+    "related_id": "bamboo-louver-047"
+  },
+  {
+    "id": "bamboo-louver-047",
+    "category": "bamboo-louver",
+    "code": "V6",
+    "name": "Бамбуковый лувер V6",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 47,
+    "related_id": "bamboo-047"
   },
   {
     "id": "bamboo-048",
@@ -526,7 +1091,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 48
+    "source_page": 48,
+    "related_id": "bamboo-louver-048"
+  },
+  {
+    "id": "bamboo-louver-048",
+    "category": "bamboo-louver",
+    "code": "V8",
+    "name": "Бамбуковый лувер V8",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 48,
+    "related_id": "bamboo-048"
   },
   {
     "id": "bamboo-049",
@@ -537,7 +1114,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 49
+    "source_page": 49,
+    "related_id": "bamboo-louver-049"
+  },
+  {
+    "id": "bamboo-louver-049",
+    "category": "bamboo-louver",
+    "code": "YK-105",
+    "name": "Бамбуковый лувер YK-105",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 49,
+    "related_id": "bamboo-049"
   },
   {
     "id": "bamboo-050",
@@ -548,7 +1137,19 @@
     "texture": "с эффектом водной глади",
     "finish": "",
     "price": null,
-    "source_page": 50
+    "source_page": 50,
+    "related_id": "bamboo-louver-050"
+  },
+  {
+    "id": "bamboo-louver-050",
+    "category": "bamboo-louver",
+    "code": "Водная гладь бронза",
+    "name": "Бамбуковый лувер Водная гладь бронза",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 50,
+    "related_id": "bamboo-050"
   },
   {
     "id": "bamboo-051",
@@ -559,7 +1160,19 @@
     "texture": "с эффектом водной глади",
     "finish": "",
     "price": null,
-    "source_page": 51
+    "source_page": 51,
+    "related_id": "bamboo-louver-051"
+  },
+  {
+    "id": "bamboo-louver-051",
+    "category": "bamboo-louver",
+    "code": "Водная гладь золото",
+    "name": "Бамбуковый лувер Водная гладь золото",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 51,
+    "related_id": "bamboo-051"
   },
   {
     "id": "bamboo-052",
@@ -570,7 +1183,19 @@
     "texture": "с эффектом водной глади",
     "finish": "",
     "price": null,
-    "source_page": 52
+    "source_page": 52,
+    "related_id": "bamboo-louver-052"
+  },
+  {
+    "id": "bamboo-louver-052",
+    "category": "bamboo-louver",
+    "code": "Водная гладь серебро",
+    "name": "Бамбуковый лувер Водная гладь серебро",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 52,
+    "related_id": "bamboo-052"
   },
   {
     "id": "bamboo-053",
@@ -581,7 +1206,19 @@
     "texture": "гладкая, полированная",
     "finish": "",
     "price": null,
-    "source_page": 53
+    "source_page": 53,
+    "related_id": "bamboo-louver-053"
+  },
+  {
+    "id": "bamboo-louver-053",
+    "category": "bamboo-louver",
+    "code": "ПЭТ золото",
+    "name": "Бамбуковый лувер ПЭТ золото",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 53,
+    "related_id": "bamboo-053"
   },
   {
     "id": "bamboo-054",
@@ -592,7 +1229,19 @@
     "texture": "гладкая, полированная",
     "finish": "",
     "price": null,
-    "source_page": 54
+    "source_page": 54,
+    "related_id": "bamboo-louver-054"
+  },
+  {
+    "id": "bamboo-louver-054",
+    "category": "bamboo-louver",
+    "code": "ПЭТ серебро",
+    "name": "Бамбуковый лувер ПЭТ серебро",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 54,
+    "related_id": "bamboo-054"
   },
   {
     "id": "bamboo-055",
@@ -603,7 +1252,19 @@
     "texture": "гладкая, полированная",
     "finish": "",
     "price": null,
-    "source_page": 55
+    "source_page": 55,
+    "related_id": "bamboo-louver-055"
+  },
+  {
+    "id": "bamboo-louver-055",
+    "category": "bamboo-louver",
+    "code": "8002",
+    "name": "Бамбуковый лувер зеркало черный (8002)",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 55,
+    "related_id": "bamboo-055"
   },
   {
     "id": "bamboo-056",
@@ -614,7 +1275,19 @@
     "texture": "гладкая, полированная",
     "finish": "",
     "price": null,
-    "source_page": 56
+    "source_page": 56,
+    "related_id": "bamboo-louver-056"
+  },
+  {
+    "id": "bamboo-louver-056",
+    "category": "bamboo-louver",
+    "code": "ПЭТ бронза",
+    "name": "Бамбуковый лувер ПЭТ бронза",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 56,
+    "related_id": "bamboo-056"
   },
   {
     "id": "bamboo-057",
@@ -626,7 +1299,20 @@
     "finish": "",
     "price": null,
     "source_page": 57,
-    "verify_code": true
+    "verify_code": true,
+    "related_id": "bamboo-louver-057"
+  },
+  {
+    "id": "bamboo-louver-057",
+    "category": "bamboo-louver",
+    "code": "8051",
+    "name": "Бамбуковый лувер 8051",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 57,
+    "verify_code": true,
+    "related_id": "bamboo-057"
   },
   {
     "id": "bamboo-058",
@@ -637,7 +1323,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 58
+    "source_page": 58,
+    "related_id": "bamboo-louver-058"
+  },
+  {
+    "id": "bamboo-louver-058",
+    "category": "bamboo-louver",
+    "code": "T5040",
+    "name": "Бамбуковый лувер T5040",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 58,
+    "related_id": "bamboo-058"
   },
   {
     "id": "bamboo-059",
@@ -648,7 +1346,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 59
+    "source_page": 59,
+    "related_id": "bamboo-louver-059"
+  },
+  {
+    "id": "bamboo-louver-059",
+    "category": "bamboo-louver",
+    "code": "T5006",
+    "name": "Бамбуковый лувер T5006 (с блестками)",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 59,
+    "related_id": "bamboo-059"
   },
   {
     "id": "bamboo-060",
@@ -659,7 +1369,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 60
+    "source_page": 60,
+    "related_id": "bamboo-louver-060"
+  },
+  {
+    "id": "bamboo-louver-060",
+    "category": "bamboo-louver",
+    "code": "J0018",
+    "name": "Бамбуковый лувер J0018",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 60,
+    "related_id": "bamboo-060"
   },
   {
     "id": "bamboo-061",
@@ -670,7 +1392,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 61
+    "source_page": 61,
+    "related_id": "bamboo-louver-061"
+  },
+  {
+    "id": "bamboo-louver-061",
+    "category": "bamboo-louver",
+    "code": "J0021",
+    "name": "Бамбуковый лувер J0021",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 61,
+    "related_id": "bamboo-061"
   },
   {
     "id": "bamboo-062",
@@ -681,7 +1415,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 62
+    "source_page": 62,
+    "related_id": "bamboo-louver-062"
+  },
+  {
+    "id": "bamboo-louver-062",
+    "category": "bamboo-louver",
+    "code": "J0033",
+    "name": "Бамбуковый лувер J0033",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 62,
+    "related_id": "bamboo-062"
   },
   {
     "id": "bamboo-063",
@@ -692,7 +1438,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 63
+    "source_page": 63,
+    "related_id": "bamboo-louver-063"
+  },
+  {
+    "id": "bamboo-louver-063",
+    "category": "bamboo-louver",
+    "code": "J0035",
+    "name": "Бамбуковый лувер J0035",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 63,
+    "related_id": "bamboo-063"
   },
   {
     "id": "bamboo-064",
@@ -703,7 +1461,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 64
+    "source_page": 64,
+    "related_id": "bamboo-louver-064"
+  },
+  {
+    "id": "bamboo-louver-064",
+    "category": "bamboo-louver",
+    "code": "Q80910-9",
+    "name": "Бамбуковый лувер Q80910-9",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 64,
+    "related_id": "bamboo-064"
   },
   {
     "id": "bamboo-065",
@@ -714,7 +1484,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 65
+    "source_page": 65,
+    "related_id": "bamboo-louver-065"
+  },
+  {
+    "id": "bamboo-louver-065",
+    "category": "bamboo-louver",
+    "code": "P74-2",
+    "name": "Бамбуковый лувер P74-2",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 65,
+    "related_id": "bamboo-065"
   },
   {
     "id": "bamboo-066",
@@ -725,7 +1507,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 66
+    "source_page": 66,
+    "related_id": "bamboo-louver-066"
+  },
+  {
+    "id": "bamboo-louver-066",
+    "category": "bamboo-louver",
+    "code": "K7099-302",
+    "name": "Бамбуковый лувер K7099-302",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 66,
+    "related_id": "bamboo-066"
   },
   {
     "id": "bamboo-067",
@@ -736,7 +1530,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 67
+    "source_page": 67,
+    "related_id": "bamboo-louver-067"
+  },
+  {
+    "id": "bamboo-louver-067",
+    "category": "bamboo-louver",
+    "code": "K7189-A237-A1",
+    "name": "Бамбуковый лувер K7189-A237-A1",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 67,
+    "related_id": "bamboo-067"
   },
   {
     "id": "bamboo-068",
@@ -747,7 +1553,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 68
+    "source_page": 68,
+    "related_id": "bamboo-louver-068"
+  },
+  {
+    "id": "bamboo-louver-068",
+    "category": "bamboo-louver",
+    "code": "Z159-003",
+    "name": "Бамбуковый лувер Z159-003",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 68,
+    "related_id": "bamboo-068"
   },
   {
     "id": "bamboo-069",
@@ -758,7 +1576,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 69
+    "source_page": 69,
+    "related_id": "bamboo-louver-069"
+  },
+  {
+    "id": "bamboo-louver-069",
+    "category": "bamboo-louver",
+    "code": "012-A236",
+    "name": "Бамбуковый лувер 012-A236",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 69,
+    "related_id": "bamboo-069"
   },
   {
     "id": "bamboo-070",
@@ -769,7 +1599,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 70
+    "source_page": 70,
+    "related_id": "bamboo-louver-070"
+  },
+  {
+    "id": "bamboo-louver-070",
+    "category": "bamboo-louver",
+    "code": "596-А125",
+    "name": "Бамбуковый лувер 596-А125",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 70,
+    "related_id": "bamboo-070"
   },
   {
     "id": "bamboo-071",
@@ -780,7 +1622,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 71
+    "source_page": 71,
+    "related_id": "bamboo-louver-071"
+  },
+  {
+    "id": "bamboo-louver-071",
+    "category": "bamboo-louver",
+    "code": "Z-216-001",
+    "name": "Бамбуковый лувер Z-216-001",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 71,
+    "related_id": "bamboo-071"
   },
   {
     "id": "bamboo-072",
@@ -791,7 +1645,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 72
+    "source_page": 72,
+    "related_id": "bamboo-louver-072"
+  },
+  {
+    "id": "bamboo-louver-072",
+    "category": "bamboo-louver",
+    "code": "Q525-A201",
+    "name": "Бамбуковый лувер Q525-A201",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 72,
+    "related_id": "bamboo-072"
   },
   {
     "id": "bamboo-073",
@@ -802,7 +1668,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 73
+    "source_page": 73,
+    "related_id": "bamboo-louver-073"
+  },
+  {
+    "id": "bamboo-louver-073",
+    "category": "bamboo-louver",
+    "code": "Z-216-003",
+    "name": "Бамбуковый лувер Z-216-003",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 73,
+    "related_id": "bamboo-073"
   },
   {
     "id": "bamboo-074",
@@ -813,7 +1691,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 74
+    "source_page": 74,
+    "related_id": "bamboo-louver-074"
+  },
+  {
+    "id": "bamboo-louver-074",
+    "category": "bamboo-louver",
+    "code": "813202-10",
+    "name": "Бамбуковый лувер 813202-10",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 74,
+    "related_id": "bamboo-074"
   },
   {
     "id": "bamboo-075",
@@ -824,7 +1714,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 75
+    "source_page": 75,
+    "related_id": "bamboo-louver-075"
+  },
+  {
+    "id": "bamboo-louver-075",
+    "category": "bamboo-louver",
+    "code": "813209-10",
+    "name": "Бамбуковый лувер 813209-10",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 75,
+    "related_id": "bamboo-075"
   },
   {
     "id": "bamboo-076",
@@ -835,7 +1737,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 76
+    "source_page": 76,
+    "related_id": "bamboo-louver-076"
+  },
+  {
+    "id": "bamboo-louver-076",
+    "category": "bamboo-louver",
+    "code": "P75-3",
+    "name": "Бамбуковый лувер P75-3",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 76,
+    "related_id": "bamboo-076"
   },
   {
     "id": "bamboo-077",
@@ -846,7 +1760,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 77
+    "source_page": 77,
+    "related_id": "bamboo-louver-077"
+  },
+  {
+    "id": "bamboo-louver-077",
+    "category": "bamboo-louver",
+    "code": "739-A235",
+    "name": "Бамбуковый лувер 739-A235",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 77,
+    "related_id": "bamboo-077"
   },
   {
     "id": "bamboo-078",
@@ -857,7 +1783,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 78
+    "source_page": 78,
+    "related_id": "bamboo-louver-078"
+  },
+  {
+    "id": "bamboo-louver-078",
+    "category": "bamboo-louver",
+    "code": "6334K",
+    "name": "Бамбуковый лувер 6334K",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 78,
+    "related_id": "bamboo-078"
   },
   {
     "id": "bamboo-079",
@@ -868,7 +1806,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 79
+    "source_page": 79,
+    "related_id": "bamboo-louver-079"
+  },
+  {
+    "id": "bamboo-louver-079",
+    "category": "bamboo-louver",
+    "code": "4033-6",
+    "name": "Бамбуковый лувер 4033-6",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 79,
+    "related_id": "bamboo-079"
   },
   {
     "id": "bamboo-080",
@@ -879,7 +1829,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 80
+    "source_page": 80,
+    "related_id": "bamboo-louver-080"
+  },
+  {
+    "id": "bamboo-louver-080",
+    "category": "bamboo-louver",
+    "code": "741-A235",
+    "name": "Бамбуковый лувер 741-A235",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 80,
+    "related_id": "bamboo-080"
   },
   {
     "id": "bamboo-081",
@@ -890,7 +1852,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 81
+    "source_page": 81,
+    "related_id": "bamboo-louver-081"
+  },
+  {
+    "id": "bamboo-louver-081",
+    "category": "bamboo-louver",
+    "code": "P40",
+    "name": "Бамбуковый лувер P40",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 81,
+    "related_id": "bamboo-081"
   },
   {
     "id": "bamboo-082",
@@ -901,7 +1875,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 82
+    "source_page": 82,
+    "related_id": "bamboo-louver-082"
+  },
+  {
+    "id": "bamboo-louver-082",
+    "category": "bamboo-louver",
+    "code": "P73-1",
+    "name": "Бамбуковый лувер P73-1",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 82,
+    "related_id": "bamboo-082"
   },
   {
     "id": "bamboo-083",
@@ -912,7 +1898,19 @@
     "texture": "",
     "finish": "",
     "price": null,
-    "source_page": 83
+    "source_page": 83,
+    "related_id": "bamboo-louver-083"
+  },
+  {
+    "id": "bamboo-louver-083",
+    "category": "bamboo-louver",
+    "code": "J0004",
+    "name": "Бамбуковый лувер J0004",
+    "size": "2900 × 150 мм",
+    "texture": "Рельеф",
+    "price": null,
+    "source_page": 83,
+    "related_id": "bamboo-083"
   },
   {
     "id": "louver-001",
