@@ -9,7 +9,9 @@
     "finish": "кристалическое/алмазное зерно",
     "price": null,
     "source_page": 1,
-    "related_id": "bamboo-louver-001"
+    "related_id": "bamboo-louver-001",
+    "weight": "11,5 кг",
+    "pair_image": "pair-001"
   },
   {
     "id": "bamboo-louver-001",
@@ -20,7 +22,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 1,
-    "related_id": "bamboo-001"
+    "related_id": "bamboo-001",
+    "pair_image": "pair-001"
   },
   {
     "id": "bamboo-002",
@@ -32,7 +35,9 @@
     "finish": "кристалическое/алмазное зерно",
     "price": null,
     "source_page": 2,
-    "related_id": "bamboo-louver-002"
+    "related_id": "bamboo-louver-002",
+    "weight": "11,5 кг",
+    "pair_image": "pair-002"
   },
   {
     "id": "bamboo-louver-002",
@@ -43,7 +48,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 2,
-    "related_id": "bamboo-002"
+    "related_id": "bamboo-002",
+    "pair_image": "pair-002"
   },
   {
     "id": "bamboo-003",
@@ -55,7 +61,9 @@
     "finish": "кристалическое/алмазное зерно",
     "price": null,
     "source_page": 3,
-    "related_id": "bamboo-louver-003"
+    "related_id": "bamboo-louver-003",
+    "weight": "11,5 кг",
+    "pair_image": "pair-003"
   },
   {
     "id": "bamboo-louver-003",
@@ -66,7 +74,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 3,
-    "related_id": "bamboo-003"
+    "related_id": "bamboo-003",
+    "pair_image": "pair-003"
   },
   {
     "id": "bamboo-004",
@@ -78,7 +87,9 @@
     "finish": "",
     "price": null,
     "source_page": 4,
-    "related_id": "bamboo-louver-004"
+    "related_id": "bamboo-louver-004",
+    "weight": "11,5 кг",
+    "pair_image": "pair-004"
   },
   {
     "id": "bamboo-louver-004",
@@ -89,7 +100,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 4,
-    "related_id": "bamboo-004"
+    "related_id": "bamboo-004",
+    "pair_image": "pair-004"
   },
   {
     "id": "bamboo-005",
@@ -101,7 +113,9 @@
     "finish": "",
     "price": null,
     "source_page": 5,
-    "related_id": "bamboo-louver-005"
+    "related_id": "bamboo-louver-005",
+    "weight": "11,5 кг",
+    "pair_image": "pair-005"
   },
   {
     "id": "bamboo-louver-005",
@@ -112,7 +126,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 5,
-    "related_id": "bamboo-005"
+    "related_id": "bamboo-005",
+    "pair_image": "pair-005"
   },
   {
     "id": "bamboo-006",
@@ -124,7 +139,9 @@
     "finish": "",
     "price": null,
     "source_page": 6,
-    "related_id": "bamboo-louver-006"
+    "related_id": "bamboo-louver-006",
+    "weight": "11,5 кг",
+    "pair_image": "pair-006"
   },
   {
     "id": "bamboo-louver-006",
@@ -135,7 +152,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 6,
-    "related_id": "bamboo-006"
+    "related_id": "bamboo-006",
+    "pair_image": "pair-006"
   },
   {
     "id": "bamboo-007",
@@ -147,7 +165,9 @@
     "finish": "",
     "price": null,
     "source_page": 7,
-    "related_id": "bamboo-louver-007"
+    "related_id": "bamboo-louver-007",
+    "weight": "11,5 кг",
+    "pair_image": "pair-007"
   },
   {
     "id": "bamboo-louver-007",
@@ -158,7 +178,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 7,
-    "related_id": "bamboo-007"
+    "related_id": "bamboo-007",
+    "pair_image": "pair-007"
   },
   {
     "id": "bamboo-008",
@@ -170,7 +191,9 @@
     "finish": "",
     "price": null,
     "source_page": 8,
-    "related_id": "bamboo-louver-008"
+    "related_id": "bamboo-louver-008",
+    "weight": "11,5 кг",
+    "pair_image": "pair-008"
   },
   {
     "id": "bamboo-louver-008",
@@ -181,7 +204,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 8,
-    "related_id": "bamboo-008"
+    "related_id": "bamboo-008",
+    "pair_image": "pair-008"
   },
   {
     "id": "bamboo-009",
@@ -193,7 +217,9 @@
     "finish": "",
     "price": null,
     "source_page": 9,
-    "related_id": "bamboo-louver-009"
+    "related_id": "bamboo-louver-009",
+    "weight": "11,5 кг",
+    "pair_image": "pair-009"
   },
   {
     "id": "bamboo-louver-009",
@@ -204,7 +230,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 9,
-    "related_id": "bamboo-009"
+    "related_id": "bamboo-009",
+    "pair_image": "pair-009"
   },
   {
     "id": "bamboo-010",
@@ -216,7 +243,9 @@
     "finish": "",
     "price": null,
     "source_page": 10,
-    "related_id": "bamboo-louver-010"
+    "related_id": "bamboo-louver-010",
+    "weight": "11,5 кг",
+    "pair_image": "pair-010"
   },
   {
     "id": "bamboo-louver-010",
@@ -227,7 +256,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 10,
-    "related_id": "bamboo-010"
+    "related_id": "bamboo-010",
+    "pair_image": "pair-010"
   },
   {
     "id": "bamboo-011",
@@ -239,7 +269,9 @@
     "finish": "",
     "price": null,
     "source_page": 11,
-    "related_id": "bamboo-louver-011"
+    "related_id": "bamboo-louver-011",
+    "weight": "11,5 кг",
+    "pair_image": "pair-011"
   },
   {
     "id": "bamboo-louver-011",
@@ -250,7 +282,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 11,
-    "related_id": "bamboo-011"
+    "related_id": "bamboo-011",
+    "pair_image": "pair-011"
   },
   {
     "id": "bamboo-012",
@@ -262,7 +295,9 @@
     "finish": "",
     "price": null,
     "source_page": 12,
-    "related_id": "bamboo-louver-012"
+    "related_id": "bamboo-louver-012",
+    "weight": "11,5 кг",
+    "pair_image": "pair-012"
   },
   {
     "id": "bamboo-louver-012",
@@ -273,7 +308,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 12,
-    "related_id": "bamboo-012"
+    "related_id": "bamboo-012",
+    "pair_image": "pair-012"
   },
   {
     "id": "bamboo-013",
@@ -285,7 +321,9 @@
     "finish": "",
     "price": null,
     "source_page": 13,
-    "related_id": "bamboo-louver-013"
+    "related_id": "bamboo-louver-013",
+    "weight": "11,5 кг",
+    "pair_image": "pair-013"
   },
   {
     "id": "bamboo-louver-013",
@@ -296,7 +334,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 13,
-    "related_id": "bamboo-013"
+    "related_id": "bamboo-013",
+    "pair_image": "pair-013"
   },
   {
     "id": "bamboo-014",
@@ -308,7 +347,9 @@
     "finish": "",
     "price": null,
     "source_page": 14,
-    "related_id": "bamboo-louver-014"
+    "related_id": "bamboo-louver-014",
+    "weight": "11,5 кг",
+    "pair_image": "pair-014"
   },
   {
     "id": "bamboo-louver-014",
@@ -319,7 +360,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 14,
-    "related_id": "bamboo-014"
+    "related_id": "bamboo-014",
+    "pair_image": "pair-014"
   },
   {
     "id": "bamboo-015",
@@ -331,7 +373,9 @@
     "finish": "",
     "price": null,
     "source_page": 15,
-    "related_id": "bamboo-louver-015"
+    "related_id": "bamboo-louver-015",
+    "weight": "11,5 кг",
+    "pair_image": "pair-015"
   },
   {
     "id": "bamboo-louver-015",
@@ -342,7 +386,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 15,
-    "related_id": "bamboo-015"
+    "related_id": "bamboo-015",
+    "pair_image": "pair-015"
   },
   {
     "id": "bamboo-016",
@@ -355,7 +400,9 @@
     "price": null,
     "source_page": 16,
     "verify_code": true,
-    "related_id": "bamboo-louver-016"
+    "related_id": "bamboo-louver-016",
+    "weight": "11,5 кг",
+    "pair_image": "pair-016"
   },
   {
     "id": "bamboo-louver-016",
@@ -367,7 +414,8 @@
     "price": null,
     "source_page": 16,
     "verify_code": true,
-    "related_id": "bamboo-016"
+    "related_id": "bamboo-016",
+    "pair_image": "pair-016"
   },
   {
     "id": "bamboo-017",
@@ -379,7 +427,9 @@
     "finish": "",
     "price": null,
     "source_page": 17,
-    "related_id": "bamboo-louver-017"
+    "related_id": "bamboo-louver-017",
+    "weight": "11,5 кг",
+    "pair_image": "pair-017"
   },
   {
     "id": "bamboo-louver-017",
@@ -390,7 +440,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 17,
-    "related_id": "bamboo-017"
+    "related_id": "bamboo-017",
+    "pair_image": "pair-017"
   },
   {
     "id": "bamboo-018",
@@ -402,7 +453,9 @@
     "finish": "",
     "price": null,
     "source_page": 18,
-    "related_id": "bamboo-louver-018"
+    "related_id": "bamboo-louver-018",
+    "weight": "11,5 кг",
+    "pair_image": "pair-018"
   },
   {
     "id": "bamboo-louver-018",
@@ -413,7 +466,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 18,
-    "related_id": "bamboo-018"
+    "related_id": "bamboo-018",
+    "pair_image": "pair-018"
   },
   {
     "id": "bamboo-019",
@@ -425,7 +479,9 @@
     "finish": "",
     "price": null,
     "source_page": 19,
-    "related_id": "bamboo-louver-019"
+    "related_id": "bamboo-louver-019",
+    "weight": "11,5 кг",
+    "pair_image": "pair-019"
   },
   {
     "id": "bamboo-louver-019",
@@ -436,7 +492,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 19,
-    "related_id": "bamboo-019"
+    "related_id": "bamboo-019",
+    "pair_image": "pair-019"
   },
   {
     "id": "bamboo-020",
@@ -448,7 +505,9 @@
     "finish": "",
     "price": null,
     "source_page": 20,
-    "related_id": "bamboo-louver-020"
+    "related_id": "bamboo-louver-020",
+    "weight": "11,5 кг",
+    "pair_image": "pair-020"
   },
   {
     "id": "bamboo-louver-020",
@@ -459,7 +518,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 20,
-    "related_id": "bamboo-020"
+    "related_id": "bamboo-020",
+    "pair_image": "pair-020"
   },
   {
     "id": "bamboo-021",
@@ -471,7 +531,9 @@
     "finish": "",
     "price": null,
     "source_page": 21,
-    "related_id": "bamboo-louver-021"
+    "related_id": "bamboo-louver-021",
+    "weight": "11,5 кг",
+    "pair_image": "pair-021"
   },
   {
     "id": "bamboo-louver-021",
@@ -482,7 +544,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 21,
-    "related_id": "bamboo-021"
+    "related_id": "bamboo-021",
+    "pair_image": "pair-021"
   },
   {
     "id": "bamboo-022",
@@ -494,7 +557,9 @@
     "finish": "",
     "price": null,
     "source_page": 22,
-    "related_id": "bamboo-louver-022"
+    "related_id": "bamboo-louver-022",
+    "weight": "11,5 кг",
+    "pair_image": "pair-022"
   },
   {
     "id": "bamboo-louver-022",
@@ -505,7 +570,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 22,
-    "related_id": "bamboo-022"
+    "related_id": "bamboo-022",
+    "pair_image": "pair-022"
   },
   {
     "id": "bamboo-023",
@@ -517,7 +583,9 @@
     "finish": "",
     "price": null,
     "source_page": 23,
-    "related_id": "bamboo-louver-023"
+    "related_id": "bamboo-louver-023",
+    "weight": "11,5 кг",
+    "pair_image": "pair-023"
   },
   {
     "id": "bamboo-louver-023",
@@ -528,7 +596,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 23,
-    "related_id": "bamboo-023"
+    "related_id": "bamboo-023",
+    "pair_image": "pair-023"
   },
   {
     "id": "bamboo-024",
@@ -540,7 +609,9 @@
     "finish": "тканевая",
     "price": null,
     "source_page": 24,
-    "related_id": "bamboo-louver-024"
+    "related_id": "bamboo-louver-024",
+    "weight": "11,5 кг",
+    "pair_image": "pair-024"
   },
   {
     "id": "bamboo-louver-024",
@@ -551,7 +622,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 24,
-    "related_id": "bamboo-024"
+    "related_id": "bamboo-024",
+    "pair_image": "pair-024"
   },
   {
     "id": "bamboo-025",
@@ -563,7 +635,9 @@
     "finish": "тканевая",
     "price": null,
     "source_page": 25,
-    "related_id": "bamboo-louver-025"
+    "related_id": "bamboo-louver-025",
+    "weight": "11,5 кг",
+    "pair_image": "pair-025"
   },
   {
     "id": "bamboo-louver-025",
@@ -574,7 +648,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 25,
-    "related_id": "bamboo-025"
+    "related_id": "bamboo-025",
+    "pair_image": "pair-025"
   },
   {
     "id": "bamboo-026",
@@ -586,7 +661,9 @@
     "finish": "тканевая",
     "price": null,
     "source_page": 26,
-    "related_id": "bamboo-louver-026"
+    "related_id": "bamboo-louver-026",
+    "weight": "11,5 кг",
+    "pair_image": "pair-026"
   },
   {
     "id": "bamboo-louver-026",
@@ -597,7 +674,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 26,
-    "related_id": "bamboo-026"
+    "related_id": "bamboo-026",
+    "pair_image": "pair-026"
   },
   {
     "id": "bamboo-027",
@@ -609,7 +687,9 @@
     "finish": "тканевая",
     "price": null,
     "source_page": 27,
-    "related_id": "bamboo-louver-027"
+    "related_id": "bamboo-louver-027",
+    "weight": "11,5 кг",
+    "pair_image": "pair-027"
   },
   {
     "id": "bamboo-louver-027",
@@ -620,7 +700,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 27,
-    "related_id": "bamboo-027"
+    "related_id": "bamboo-027",
+    "pair_image": "pair-027"
   },
   {
     "id": "bamboo-028",
@@ -632,7 +713,9 @@
     "finish": "Шлифованная",
     "price": null,
     "source_page": 28,
-    "related_id": "bamboo-louver-028"
+    "related_id": "bamboo-louver-028",
+    "weight": "11,5 кг",
+    "pair_image": "pair-028"
   },
   {
     "id": "bamboo-louver-028",
@@ -643,7 +726,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 28,
-    "related_id": "bamboo-028"
+    "related_id": "bamboo-028",
+    "pair_image": "pair-028"
   },
   {
     "id": "bamboo-029",
@@ -655,7 +739,9 @@
     "finish": "Шлифованная",
     "price": null,
     "source_page": 29,
-    "related_id": "bamboo-louver-029"
+    "related_id": "bamboo-louver-029",
+    "weight": "11,5 кг",
+    "pair_image": "pair-029"
   },
   {
     "id": "bamboo-louver-029",
@@ -666,7 +752,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 29,
-    "related_id": "bamboo-029"
+    "related_id": "bamboo-029",
+    "pair_image": "pair-029"
   },
   {
     "id": "bamboo-030",
@@ -678,7 +765,9 @@
     "finish": "Шлифованная",
     "price": null,
     "source_page": 30,
-    "related_id": "bamboo-louver-030"
+    "related_id": "bamboo-louver-030",
+    "weight": "11,5 кг",
+    "pair_image": "pair-030"
   },
   {
     "id": "bamboo-louver-030",
@@ -689,7 +778,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 30,
-    "related_id": "bamboo-030"
+    "related_id": "bamboo-030",
+    "pair_image": "pair-030"
   },
   {
     "id": "bamboo-031",
@@ -701,7 +791,9 @@
     "finish": "Шлифованная",
     "price": null,
     "source_page": 31,
-    "related_id": "bamboo-louver-031"
+    "related_id": "bamboo-louver-031",
+    "weight": "11,5 кг",
+    "pair_image": "pair-031"
   },
   {
     "id": "bamboo-louver-031",
@@ -712,7 +804,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 31,
-    "related_id": "bamboo-031"
+    "related_id": "bamboo-031",
+    "pair_image": "pair-031"
   },
   {
     "id": "bamboo-032",
@@ -724,7 +817,9 @@
     "finish": "Шлифованная",
     "price": null,
     "source_page": 32,
-    "related_id": "bamboo-louver-032"
+    "related_id": "bamboo-louver-032",
+    "weight": "11,5 кг",
+    "pair_image": "pair-032"
   },
   {
     "id": "bamboo-louver-032",
@@ -735,7 +830,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 32,
-    "related_id": "bamboo-032"
+    "related_id": "bamboo-032",
+    "pair_image": "pair-032"
   },
   {
     "id": "bamboo-033",
@@ -747,7 +843,9 @@
     "finish": "",
     "price": null,
     "source_page": 33,
-    "related_id": "bamboo-louver-033"
+    "related_id": "bamboo-louver-033",
+    "weight": "11,5 кг",
+    "pair_image": "pair-033"
   },
   {
     "id": "bamboo-louver-033",
@@ -758,7 +856,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 33,
-    "related_id": "bamboo-033"
+    "related_id": "bamboo-033",
+    "pair_image": "pair-033"
   },
   {
     "id": "bamboo-034",
@@ -770,7 +869,9 @@
     "finish": "",
     "price": null,
     "source_page": 34,
-    "related_id": "bamboo-louver-034"
+    "related_id": "bamboo-louver-034",
+    "weight": "11,5 кг",
+    "pair_image": "pair-034"
   },
   {
     "id": "bamboo-louver-034",
@@ -781,7 +882,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 34,
-    "related_id": "bamboo-034"
+    "related_id": "bamboo-034",
+    "pair_image": "pair-034"
   },
   {
     "id": "bamboo-035",
@@ -793,7 +895,9 @@
     "finish": "",
     "price": null,
     "source_page": 35,
-    "related_id": "bamboo-louver-035"
+    "related_id": "bamboo-louver-035",
+    "weight": "11,5 кг",
+    "pair_image": "pair-035"
   },
   {
     "id": "bamboo-louver-035",
@@ -804,7 +908,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 35,
-    "related_id": "bamboo-035"
+    "related_id": "bamboo-035",
+    "pair_image": "pair-035"
   },
   {
     "id": "bamboo-036",
@@ -816,7 +921,9 @@
     "finish": "",
     "price": null,
     "source_page": 36,
-    "related_id": "bamboo-louver-036"
+    "related_id": "bamboo-louver-036",
+    "weight": "11,5 кг",
+    "pair_image": "pair-036"
   },
   {
     "id": "bamboo-louver-036",
@@ -827,7 +934,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 36,
-    "related_id": "bamboo-036"
+    "related_id": "bamboo-036",
+    "pair_image": "pair-036"
   },
   {
     "id": "bamboo-037",
@@ -839,7 +947,9 @@
     "finish": "",
     "price": null,
     "source_page": 37,
-    "related_id": "bamboo-louver-037"
+    "related_id": "bamboo-louver-037",
+    "weight": "11,5 кг",
+    "pair_image": "pair-037"
   },
   {
     "id": "bamboo-louver-037",
@@ -850,7 +960,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 37,
-    "related_id": "bamboo-037"
+    "related_id": "bamboo-037",
+    "pair_image": "pair-037"
   },
   {
     "id": "bamboo-038",
@@ -862,7 +973,9 @@
     "finish": "",
     "price": null,
     "source_page": 38,
-    "related_id": "bamboo-louver-038"
+    "related_id": "bamboo-louver-038",
+    "weight": "11,5 кг",
+    "pair_image": "pair-038"
   },
   {
     "id": "bamboo-louver-038",
@@ -873,7 +986,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 38,
-    "related_id": "bamboo-038"
+    "related_id": "bamboo-038",
+    "pair_image": "pair-038"
   },
   {
     "id": "bamboo-039",
@@ -885,7 +999,9 @@
     "finish": "",
     "price": null,
     "source_page": 39,
-    "related_id": "bamboo-louver-039"
+    "related_id": "bamboo-louver-039",
+    "weight": "11,5 кг",
+    "pair_image": "pair-039"
   },
   {
     "id": "bamboo-louver-039",
@@ -896,7 +1012,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 39,
-    "related_id": "bamboo-039"
+    "related_id": "bamboo-039",
+    "pair_image": "pair-039"
   },
   {
     "id": "bamboo-040",
@@ -908,7 +1025,9 @@
     "finish": "",
     "price": null,
     "source_page": 40,
-    "related_id": "bamboo-louver-040"
+    "related_id": "bamboo-louver-040",
+    "weight": "11,5 кг",
+    "pair_image": "pair-040"
   },
   {
     "id": "bamboo-louver-040",
@@ -919,7 +1038,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 40,
-    "related_id": "bamboo-040"
+    "related_id": "bamboo-040",
+    "pair_image": "pair-040"
   },
   {
     "id": "bamboo-041",
@@ -931,7 +1051,9 @@
     "finish": "",
     "price": null,
     "source_page": 41,
-    "related_id": "bamboo-louver-041"
+    "related_id": "bamboo-louver-041",
+    "weight": "11,5 кг",
+    "pair_image": "pair-041"
   },
   {
     "id": "bamboo-louver-041",
@@ -942,7 +1064,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 41,
-    "related_id": "bamboo-041"
+    "related_id": "bamboo-041",
+    "pair_image": "pair-041"
   },
   {
     "id": "bamboo-042",
@@ -954,7 +1077,9 @@
     "finish": "",
     "price": null,
     "source_page": 42,
-    "related_id": "bamboo-louver-042"
+    "related_id": "bamboo-louver-042",
+    "weight": "11,5 кг",
+    "pair_image": "pair-042"
   },
   {
     "id": "bamboo-louver-042",
@@ -965,7 +1090,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 42,
-    "related_id": "bamboo-042"
+    "related_id": "bamboo-042",
+    "pair_image": "pair-042"
   },
   {
     "id": "bamboo-043",
@@ -977,7 +1103,9 @@
     "finish": "",
     "price": null,
     "source_page": 43,
-    "related_id": "bamboo-louver-043"
+    "related_id": "bamboo-louver-043",
+    "weight": "11,5 кг",
+    "pair_image": "pair-043"
   },
   {
     "id": "bamboo-louver-043",
@@ -988,7 +1116,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 43,
-    "related_id": "bamboo-043"
+    "related_id": "bamboo-043",
+    "pair_image": "pair-043"
   },
   {
     "id": "bamboo-044",
@@ -1000,7 +1129,9 @@
     "finish": "",
     "price": null,
     "source_page": 44,
-    "related_id": "bamboo-louver-044"
+    "related_id": "bamboo-louver-044",
+    "weight": "11,5 кг",
+    "pair_image": "pair-044"
   },
   {
     "id": "bamboo-louver-044",
@@ -1011,7 +1142,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 44,
-    "related_id": "bamboo-044"
+    "related_id": "bamboo-044",
+    "pair_image": "pair-044"
   },
   {
     "id": "bamboo-045",
@@ -1023,7 +1155,9 @@
     "finish": "",
     "price": null,
     "source_page": 45,
-    "related_id": "bamboo-louver-045"
+    "related_id": "bamboo-louver-045",
+    "weight": "11,5 кг",
+    "pair_image": "pair-045"
   },
   {
     "id": "bamboo-louver-045",
@@ -1034,7 +1168,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 45,
-    "related_id": "bamboo-045"
+    "related_id": "bamboo-045",
+    "pair_image": "pair-045"
   },
   {
     "id": "bamboo-046",
@@ -1046,7 +1181,9 @@
     "finish": "",
     "price": null,
     "source_page": 46,
-    "related_id": "bamboo-louver-046"
+    "related_id": "bamboo-louver-046",
+    "weight": "11,5 кг",
+    "pair_image": "pair-046"
   },
   {
     "id": "bamboo-louver-046",
@@ -1057,7 +1194,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 46,
-    "related_id": "bamboo-046"
+    "related_id": "bamboo-046",
+    "pair_image": "pair-046"
   },
   {
     "id": "bamboo-047",
@@ -1069,7 +1207,9 @@
     "finish": "",
     "price": null,
     "source_page": 47,
-    "related_id": "bamboo-louver-047"
+    "related_id": "bamboo-louver-047",
+    "weight": "11,5 кг",
+    "pair_image": "pair-047"
   },
   {
     "id": "bamboo-louver-047",
@@ -1080,7 +1220,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 47,
-    "related_id": "bamboo-047"
+    "related_id": "bamboo-047",
+    "pair_image": "pair-047"
   },
   {
     "id": "bamboo-048",
@@ -1092,7 +1233,9 @@
     "finish": "",
     "price": null,
     "source_page": 48,
-    "related_id": "bamboo-louver-048"
+    "related_id": "bamboo-louver-048",
+    "weight": "11,5 кг",
+    "pair_image": "pair-048"
   },
   {
     "id": "bamboo-louver-048",
@@ -1103,7 +1246,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 48,
-    "related_id": "bamboo-048"
+    "related_id": "bamboo-048",
+    "pair_image": "pair-048"
   },
   {
     "id": "bamboo-049",
@@ -1115,7 +1259,9 @@
     "finish": "",
     "price": null,
     "source_page": 49,
-    "related_id": "bamboo-louver-049"
+    "related_id": "bamboo-louver-049",
+    "weight": "11,5 кг",
+    "pair_image": "pair-049"
   },
   {
     "id": "bamboo-louver-049",
@@ -1126,7 +1272,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 49,
-    "related_id": "bamboo-049"
+    "related_id": "bamboo-049",
+    "pair_image": "pair-049"
   },
   {
     "id": "bamboo-050",
@@ -1138,7 +1285,9 @@
     "finish": "",
     "price": null,
     "source_page": 50,
-    "related_id": "bamboo-louver-050"
+    "related_id": "bamboo-louver-050",
+    "weight": "11,5 кг",
+    "pair_image": "pair-050"
   },
   {
     "id": "bamboo-louver-050",
@@ -1149,7 +1298,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 50,
-    "related_id": "bamboo-050"
+    "related_id": "bamboo-050",
+    "pair_image": "pair-050"
   },
   {
     "id": "bamboo-051",
@@ -1161,7 +1311,9 @@
     "finish": "",
     "price": null,
     "source_page": 51,
-    "related_id": "bamboo-louver-051"
+    "related_id": "bamboo-louver-051",
+    "weight": "11,5 кг",
+    "pair_image": "pair-051"
   },
   {
     "id": "bamboo-louver-051",
@@ -1172,7 +1324,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 51,
-    "related_id": "bamboo-051"
+    "related_id": "bamboo-051",
+    "pair_image": "pair-051"
   },
   {
     "id": "bamboo-052",
@@ -1184,7 +1337,9 @@
     "finish": "",
     "price": null,
     "source_page": 52,
-    "related_id": "bamboo-louver-052"
+    "related_id": "bamboo-louver-052",
+    "weight": "11,5 кг",
+    "pair_image": "pair-052"
   },
   {
     "id": "bamboo-louver-052",
@@ -1195,7 +1350,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 52,
-    "related_id": "bamboo-052"
+    "related_id": "bamboo-052",
+    "pair_image": "pair-052"
   },
   {
     "id": "bamboo-053",
@@ -1207,7 +1363,9 @@
     "finish": "",
     "price": null,
     "source_page": 53,
-    "related_id": "bamboo-louver-053"
+    "related_id": "bamboo-louver-053",
+    "weight": "11,5 кг",
+    "pair_image": "pair-053"
   },
   {
     "id": "bamboo-louver-053",
@@ -1218,7 +1376,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 53,
-    "related_id": "bamboo-053"
+    "related_id": "bamboo-053",
+    "pair_image": "pair-053"
   },
   {
     "id": "bamboo-054",
@@ -1230,7 +1389,9 @@
     "finish": "",
     "price": null,
     "source_page": 54,
-    "related_id": "bamboo-louver-054"
+    "related_id": "bamboo-louver-054",
+    "weight": "11,5 кг",
+    "pair_image": "pair-054"
   },
   {
     "id": "bamboo-louver-054",
@@ -1241,7 +1402,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 54,
-    "related_id": "bamboo-054"
+    "related_id": "bamboo-054",
+    "pair_image": "pair-054"
   },
   {
     "id": "bamboo-055",
@@ -1253,7 +1415,9 @@
     "finish": "",
     "price": null,
     "source_page": 55,
-    "related_id": "bamboo-louver-055"
+    "related_id": "bamboo-louver-055",
+    "weight": "11,5 кг",
+    "pair_image": "pair-055"
   },
   {
     "id": "bamboo-louver-055",
@@ -1264,7 +1428,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 55,
-    "related_id": "bamboo-055"
+    "related_id": "bamboo-055",
+    "pair_image": "pair-055"
   },
   {
     "id": "bamboo-056",
@@ -1276,7 +1441,9 @@
     "finish": "",
     "price": null,
     "source_page": 56,
-    "related_id": "bamboo-louver-056"
+    "related_id": "bamboo-louver-056",
+    "weight": "11,5 кг",
+    "pair_image": "pair-056"
   },
   {
     "id": "bamboo-louver-056",
@@ -1287,7 +1454,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 56,
-    "related_id": "bamboo-056"
+    "related_id": "bamboo-056",
+    "pair_image": "pair-056"
   },
   {
     "id": "bamboo-057",
@@ -1300,7 +1468,9 @@
     "price": null,
     "source_page": 57,
     "verify_code": true,
-    "related_id": "bamboo-louver-057"
+    "related_id": "bamboo-louver-057",
+    "weight": "11,5 кг",
+    "pair_image": "pair-057"
   },
   {
     "id": "bamboo-louver-057",
@@ -1312,7 +1482,8 @@
     "price": null,
     "source_page": 57,
     "verify_code": true,
-    "related_id": "bamboo-057"
+    "related_id": "bamboo-057",
+    "pair_image": "pair-057"
   },
   {
     "id": "bamboo-058",
@@ -1324,7 +1495,9 @@
     "finish": "",
     "price": null,
     "source_page": 58,
-    "related_id": "bamboo-louver-058"
+    "related_id": "bamboo-louver-058",
+    "weight": "11,5 кг",
+    "pair_image": "pair-058"
   },
   {
     "id": "bamboo-louver-058",
@@ -1335,7 +1508,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 58,
-    "related_id": "bamboo-058"
+    "related_id": "bamboo-058",
+    "pair_image": "pair-058"
   },
   {
     "id": "bamboo-059",
@@ -1347,7 +1521,9 @@
     "finish": "",
     "price": null,
     "source_page": 59,
-    "related_id": "bamboo-louver-059"
+    "related_id": "bamboo-louver-059",
+    "weight": "11,5 кг",
+    "pair_image": "pair-059"
   },
   {
     "id": "bamboo-louver-059",
@@ -1358,7 +1534,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 59,
-    "related_id": "bamboo-059"
+    "related_id": "bamboo-059",
+    "pair_image": "pair-059"
   },
   {
     "id": "bamboo-060",
@@ -1370,7 +1547,9 @@
     "finish": "",
     "price": null,
     "source_page": 60,
-    "related_id": "bamboo-louver-060"
+    "related_id": "bamboo-louver-060",
+    "weight": "11,5 кг",
+    "pair_image": "pair-060"
   },
   {
     "id": "bamboo-louver-060",
@@ -1381,7 +1560,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 60,
-    "related_id": "bamboo-060"
+    "related_id": "bamboo-060",
+    "pair_image": "pair-060"
   },
   {
     "id": "bamboo-061",
@@ -1393,7 +1573,9 @@
     "finish": "",
     "price": null,
     "source_page": 61,
-    "related_id": "bamboo-louver-061"
+    "related_id": "bamboo-louver-061",
+    "weight": "11,5 кг",
+    "pair_image": "pair-061"
   },
   {
     "id": "bamboo-louver-061",
@@ -1404,7 +1586,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 61,
-    "related_id": "bamboo-061"
+    "related_id": "bamboo-061",
+    "pair_image": "pair-061"
   },
   {
     "id": "bamboo-062",
@@ -1416,7 +1599,9 @@
     "finish": "",
     "price": null,
     "source_page": 62,
-    "related_id": "bamboo-louver-062"
+    "related_id": "bamboo-louver-062",
+    "weight": "11,5 кг",
+    "pair_image": "pair-062"
   },
   {
     "id": "bamboo-louver-062",
@@ -1427,7 +1612,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 62,
-    "related_id": "bamboo-062"
+    "related_id": "bamboo-062",
+    "pair_image": "pair-062"
   },
   {
     "id": "bamboo-063",
@@ -1439,7 +1625,9 @@
     "finish": "",
     "price": null,
     "source_page": 63,
-    "related_id": "bamboo-louver-063"
+    "related_id": "bamboo-louver-063",
+    "weight": "11,5 кг",
+    "pair_image": "pair-063"
   },
   {
     "id": "bamboo-louver-063",
@@ -1450,7 +1638,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 63,
-    "related_id": "bamboo-063"
+    "related_id": "bamboo-063",
+    "pair_image": "pair-063"
   },
   {
     "id": "bamboo-064",
@@ -1462,7 +1651,9 @@
     "finish": "",
     "price": null,
     "source_page": 64,
-    "related_id": "bamboo-louver-064"
+    "related_id": "bamboo-louver-064",
+    "weight": "11,5 кг",
+    "pair_image": "pair-064"
   },
   {
     "id": "bamboo-louver-064",
@@ -1473,7 +1664,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 64,
-    "related_id": "bamboo-064"
+    "related_id": "bamboo-064",
+    "pair_image": "pair-064"
   },
   {
     "id": "bamboo-065",
@@ -1485,7 +1677,9 @@
     "finish": "",
     "price": null,
     "source_page": 65,
-    "related_id": "bamboo-louver-065"
+    "related_id": "bamboo-louver-065",
+    "weight": "11,5 кг",
+    "pair_image": "pair-065"
   },
   {
     "id": "bamboo-louver-065",
@@ -1496,7 +1690,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 65,
-    "related_id": "bamboo-065"
+    "related_id": "bamboo-065",
+    "pair_image": "pair-065"
   },
   {
     "id": "bamboo-066",
@@ -1508,7 +1703,9 @@
     "finish": "",
     "price": null,
     "source_page": 66,
-    "related_id": "bamboo-louver-066"
+    "related_id": "bamboo-louver-066",
+    "weight": "11,5 кг",
+    "pair_image": "pair-066"
   },
   {
     "id": "bamboo-louver-066",
@@ -1519,7 +1716,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 66,
-    "related_id": "bamboo-066"
+    "related_id": "bamboo-066",
+    "pair_image": "pair-066"
   },
   {
     "id": "bamboo-067",
@@ -1531,7 +1729,9 @@
     "finish": "",
     "price": null,
     "source_page": 67,
-    "related_id": "bamboo-louver-067"
+    "related_id": "bamboo-louver-067",
+    "weight": "11,5 кг",
+    "pair_image": "pair-067"
   },
   {
     "id": "bamboo-louver-067",
@@ -1542,7 +1742,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 67,
-    "related_id": "bamboo-067"
+    "related_id": "bamboo-067",
+    "pair_image": "pair-067"
   },
   {
     "id": "bamboo-068",
@@ -1554,7 +1755,9 @@
     "finish": "",
     "price": null,
     "source_page": 68,
-    "related_id": "bamboo-louver-068"
+    "related_id": "bamboo-louver-068",
+    "weight": "11,5 кг",
+    "pair_image": "pair-068"
   },
   {
     "id": "bamboo-louver-068",
@@ -1565,7 +1768,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 68,
-    "related_id": "bamboo-068"
+    "related_id": "bamboo-068",
+    "pair_image": "pair-068"
   },
   {
     "id": "bamboo-069",
@@ -1577,7 +1781,9 @@
     "finish": "",
     "price": null,
     "source_page": 69,
-    "related_id": "bamboo-louver-069"
+    "related_id": "bamboo-louver-069",
+    "weight": "11,5 кг",
+    "pair_image": "pair-069"
   },
   {
     "id": "bamboo-louver-069",
@@ -1588,7 +1794,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 69,
-    "related_id": "bamboo-069"
+    "related_id": "bamboo-069",
+    "pair_image": "pair-069"
   },
   {
     "id": "bamboo-070",
@@ -1600,7 +1807,9 @@
     "finish": "",
     "price": null,
     "source_page": 70,
-    "related_id": "bamboo-louver-070"
+    "related_id": "bamboo-louver-070",
+    "weight": "11,5 кг",
+    "pair_image": "pair-070"
   },
   {
     "id": "bamboo-louver-070",
@@ -1611,7 +1820,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 70,
-    "related_id": "bamboo-070"
+    "related_id": "bamboo-070",
+    "pair_image": "pair-070"
   },
   {
     "id": "bamboo-071",
@@ -1623,7 +1833,9 @@
     "finish": "",
     "price": null,
     "source_page": 71,
-    "related_id": "bamboo-louver-071"
+    "related_id": "bamboo-louver-071",
+    "weight": "11,5 кг",
+    "pair_image": "pair-071"
   },
   {
     "id": "bamboo-louver-071",
@@ -1634,7 +1846,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 71,
-    "related_id": "bamboo-071"
+    "related_id": "bamboo-071",
+    "pair_image": "pair-071"
   },
   {
     "id": "bamboo-072",
@@ -1646,7 +1859,9 @@
     "finish": "",
     "price": null,
     "source_page": 72,
-    "related_id": "bamboo-louver-072"
+    "related_id": "bamboo-louver-072",
+    "weight": "11,5 кг",
+    "pair_image": "pair-072"
   },
   {
     "id": "bamboo-louver-072",
@@ -1657,7 +1872,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 72,
-    "related_id": "bamboo-072"
+    "related_id": "bamboo-072",
+    "pair_image": "pair-072"
   },
   {
     "id": "bamboo-073",
@@ -1669,7 +1885,9 @@
     "finish": "",
     "price": null,
     "source_page": 73,
-    "related_id": "bamboo-louver-073"
+    "related_id": "bamboo-louver-073",
+    "weight": "11,5 кг",
+    "pair_image": "pair-073"
   },
   {
     "id": "bamboo-louver-073",
@@ -1680,7 +1898,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 73,
-    "related_id": "bamboo-073"
+    "related_id": "bamboo-073",
+    "pair_image": "pair-073"
   },
   {
     "id": "bamboo-074",
@@ -1692,7 +1911,9 @@
     "finish": "",
     "price": null,
     "source_page": 74,
-    "related_id": "bamboo-louver-074"
+    "related_id": "bamboo-louver-074",
+    "weight": "11,5 кг",
+    "pair_image": "pair-074"
   },
   {
     "id": "bamboo-louver-074",
@@ -1703,7 +1924,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 74,
-    "related_id": "bamboo-074"
+    "related_id": "bamboo-074",
+    "pair_image": "pair-074"
   },
   {
     "id": "bamboo-075",
@@ -1715,7 +1937,9 @@
     "finish": "",
     "price": null,
     "source_page": 75,
-    "related_id": "bamboo-louver-075"
+    "related_id": "bamboo-louver-075",
+    "weight": "11,5 кг",
+    "pair_image": "pair-075"
   },
   {
     "id": "bamboo-louver-075",
@@ -1726,7 +1950,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 75,
-    "related_id": "bamboo-075"
+    "related_id": "bamboo-075",
+    "pair_image": "pair-075"
   },
   {
     "id": "bamboo-076",
@@ -1738,7 +1963,9 @@
     "finish": "",
     "price": null,
     "source_page": 76,
-    "related_id": "bamboo-louver-076"
+    "related_id": "bamboo-louver-076",
+    "weight": "11,5 кг",
+    "pair_image": "pair-076"
   },
   {
     "id": "bamboo-louver-076",
@@ -1749,7 +1976,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 76,
-    "related_id": "bamboo-076"
+    "related_id": "bamboo-076",
+    "pair_image": "pair-076"
   },
   {
     "id": "bamboo-077",
@@ -1761,7 +1989,9 @@
     "finish": "",
     "price": null,
     "source_page": 77,
-    "related_id": "bamboo-louver-077"
+    "related_id": "bamboo-louver-077",
+    "weight": "11,5 кг",
+    "pair_image": "pair-077"
   },
   {
     "id": "bamboo-louver-077",
@@ -1772,7 +2002,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 77,
-    "related_id": "bamboo-077"
+    "related_id": "bamboo-077",
+    "pair_image": "pair-077"
   },
   {
     "id": "bamboo-078",
@@ -1784,7 +2015,9 @@
     "finish": "",
     "price": null,
     "source_page": 78,
-    "related_id": "bamboo-louver-078"
+    "related_id": "bamboo-louver-078",
+    "weight": "11,5 кг",
+    "pair_image": "pair-078"
   },
   {
     "id": "bamboo-louver-078",
@@ -1795,7 +2028,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 78,
-    "related_id": "bamboo-078"
+    "related_id": "bamboo-078",
+    "pair_image": "pair-078"
   },
   {
     "id": "bamboo-079",
@@ -1807,7 +2041,9 @@
     "finish": "",
     "price": null,
     "source_page": 79,
-    "related_id": "bamboo-louver-079"
+    "related_id": "bamboo-louver-079",
+    "weight": "11,5 кг",
+    "pair_image": "pair-079"
   },
   {
     "id": "bamboo-louver-079",
@@ -1818,7 +2054,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 79,
-    "related_id": "bamboo-079"
+    "related_id": "bamboo-079",
+    "pair_image": "pair-079"
   },
   {
     "id": "bamboo-080",
@@ -1830,7 +2067,9 @@
     "finish": "",
     "price": null,
     "source_page": 80,
-    "related_id": "bamboo-louver-080"
+    "related_id": "bamboo-louver-080",
+    "weight": "11,5 кг",
+    "pair_image": "pair-080"
   },
   {
     "id": "bamboo-louver-080",
@@ -1841,7 +2080,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 80,
-    "related_id": "bamboo-080"
+    "related_id": "bamboo-080",
+    "pair_image": "pair-080"
   },
   {
     "id": "bamboo-081",
@@ -1853,7 +2093,9 @@
     "finish": "",
     "price": null,
     "source_page": 81,
-    "related_id": "bamboo-louver-081"
+    "related_id": "bamboo-louver-081",
+    "weight": "11,5 кг",
+    "pair_image": "pair-081"
   },
   {
     "id": "bamboo-louver-081",
@@ -1864,7 +2106,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 81,
-    "related_id": "bamboo-081"
+    "related_id": "bamboo-081",
+    "pair_image": "pair-081"
   },
   {
     "id": "bamboo-082",
@@ -1876,7 +2119,9 @@
     "finish": "",
     "price": null,
     "source_page": 82,
-    "related_id": "bamboo-louver-082"
+    "related_id": "bamboo-louver-082",
+    "weight": "11,5 кг",
+    "pair_image": "pair-082"
   },
   {
     "id": "bamboo-louver-082",
@@ -1887,7 +2132,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 82,
-    "related_id": "bamboo-082"
+    "related_id": "bamboo-082",
+    "pair_image": "pair-082"
   },
   {
     "id": "bamboo-083",
@@ -1899,7 +2145,9 @@
     "finish": "",
     "price": null,
     "source_page": 83,
-    "related_id": "bamboo-louver-083"
+    "related_id": "bamboo-louver-083",
+    "weight": "11,5 кг",
+    "pair_image": "pair-083"
   },
   {
     "id": "bamboo-louver-083",
@@ -1910,7 +2158,8 @@
     "texture": "Рельеф",
     "price": null,
     "source_page": 83,
-    "related_id": "bamboo-083"
+    "related_id": "bamboo-083",
+    "pair_image": "pair-083"
   },
   {
     "id": "louver-001",
